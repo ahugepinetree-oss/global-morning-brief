@@ -1,0 +1,144 @@
+{
+  "date_iso": "2026-11-29",
+  "date_display": "November 29, 2026",
+  "headline": "The AI Boom Links Four Economies—But Not in the Same Way",
+  "dek": "Artificial-intelligence investment is lifting trade across the United States, China, Japan, and South Korea, while exposing sharp differences in domestic demand and economic resilience.",
+  "read_time": "8 min",
+  "story_title": "AI investment is driving trade, but growth remains uneven",
+  "story_html": "<p>The clearest economic connection among the United States, China, Japan, and South Korea is the global investment boom in artificial-intelligence infrastructure. Technology companies are spending heavily on data centers, advanced servers, memory chips, and networking equipment. That spending is creating a powerful cross-border flow of goods, even as households and policymakers in several economies remain concerned about inflation, debt, and weak consumer demand.</p><p>In the United States, the world’s largest economy is benefiting from both domestic spending and corporate investment. The Bureau of Economic Analysis revised third-quarter real GDP growth up to a 4.3% annual rate, with investment and consumer spending making important contributions. Large technology firms’ spending on software and AI infrastructure has become a significant growth engine. At the same time, Black Friday shoppers spent billions of dollars while searching for discounts, suggesting that consumers are still willing to spend—but are increasingly price-sensitive.</p><p>Asia’s picture is more export-oriented. China’s manufacturing sector is expected to remain in contraction for a second consecutive month, according to a Reuters poll, despite strong exports. The contrast points to a familiar problem: external demand can remain solid while domestic demand stays subdued. Japan faces a similar tension. Its October exports reached a record monthly value, helped by shipments connected to semiconductor production, yet the economy contracted in the July–September quarter as higher living costs squeezed household consumption.</p><p>South Korea is the most direct beneficiary of the chip cycle. The Bank of Korea sharply raised its 2027 growth forecast to 4.1%, citing strong semiconductor exports linked to AI investment, and lifted its policy rate to 3.25% amid persistent inflationary pressure. However, the central bank also expects private consumption to recover more slowly than exports. The common theme, therefore, is not simply “AI creates growth.” It is that AI investment is strengthening trade and industrial profits faster than it is improving everyday household conditions. The boom may continue, but its durability will depend on whether corporate gains spread beyond a relatively narrow group of technology companies and suppliers.</p>",
+  "b2_summary": "AI investment is connecting the four economies through demand for data centers, servers, and semiconductors. The United States is growing strongly because of consumer spending and technology investment. China and Japan are exporting well, especially in technology-related areas, but both have weak household demand. South Korea is enjoying an especially strong semiconductor boom, which has led the Bank of Korea to raise its growth forecast and interest rate. The shared story is uneven growth: companies involved in AI are doing well, while many households still face high prices, debt, or limited purchasing power.",
+  "vocabulary": [
+    {
+      "term": "infrastructure",
+      "meaning": "기본 시설이나 시스템을 뜻해요. 여기서는 데이터센터·전력망 같은 AI 운영 기반 시설(인프라)을 말해요."
+    },
+    {
+      "term": "cross-border",
+      "meaning": "국경을 넘는다는 뜻이에요. 여러 나라 사이에서 이루어지는 무역이나 투자(국경 간)를 설명할 때 써요."
+    },
+    {
+      "term": "subdued",
+      "meaning": "활발하지 않고 약한 상태예요. 경제 기사에서는 소비나 수요가 부진한(약한) 상태를 뜻해요."
+    },
+    {
+      "term": "external demand",
+      "meaning": "해외에서 들어오는 수요예요. 국내가 아닌 외국 소비자와 기업의 수요(대외 수요)를 말해요."
+    },
+    {
+      "term": "contraction",
+      "meaning": "경제 활동이 줄어드는 상태예요. 제조업 생산이나 경기의 축소·위축을 뜻해요."
+    },
+    {
+      "term": "policy rate",
+      "meaning": "중앙은행이 정하는 기준 금리예요. 다른 금리의 기준이 되는 정책금리(기준금리)를 말해요."
+    },
+    {
+      "term": "price-sensitive",
+      "meaning": "가격 변화에 민감한 상태예요. 가격이 조금만 올라가도 구매를 줄이거나 할인 상품을 찾는 소비자 행동을 뜻해요."
+    },
+    {
+      "term": "spill over",
+      "meaning": "한 분야의 효과가 다른 분야로 퍼지는 것이에요. 경제에서는 성장 효과가 다른 산업이나 가계로 확산되는 것(파급되다)을 말해요."
+    },
+    {
+      "term": "durability",
+      "meaning": "오래 지속될 수 있는 성질이에요. 경제 성장이나 회복의 지속 가능성(지속력)을 뜻해요."
+    }
+  ],
+  "expressions": [
+    {
+      "term": "make an important contribution to growth",
+      "meaning": "성장에 중요한 기여를 하다",
+      "example": "Business investment made an important contribution to growth in the third quarter.",
+      "type": "phrase"
+    },
+    {
+      "term": "remain in contraction",
+      "meaning": "계속 위축 상태에 있다",
+      "example": "The manufacturing sector may remain in contraction for another month.",
+      "type": "phrase"
+    },
+    {
+      "term": "be linked to",
+      "meaning": "~와 연결되어 있다",
+      "example": "Recent export growth is closely linked to AI infrastructure investment.",
+      "type": "phrase"
+    },
+    {
+      "term": "spread beyond",
+      "meaning": "~을 넘어 확산되다",
+      "example": "The benefits of the technology boom need to spread beyond large companies.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "Strong GDP growth is being supported by consumer spending and heavy AI-related business investment."
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Exports remain resilient, but weak domestic demand is keeping factory activity under pressure."
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "Semiconductor-related exports are strong, while inflation is weakening household consumption."
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "The semiconductor boom has lifted growth forecasts, but the recovery has not yet fully reached households."
+    }
+  ],
+  "common_theme": "AI infrastructure investment is strengthening technology-related trade and industrial profits across the four economies, while domestic demand remains uneven.",
+  "concept": {
+    "title": "External demand vs. domestic demand",
+    "explanation": "External demand comes from foreign buyers; domestic demand comes from households and businesses inside a country. An economy can export successfully while its own consumers remain cautious. That is why strong trade figures do not always mean that ordinary households immediately feel better off."
+  },
+  "quiz": {
+    "question": "Why is South Korea’s strong export growth not automatically proof of a broad household recovery?",
+    "options": [
+      "Because semiconductor exports can grow faster than wages and consumer spending.",
+      "Because South Korea no longer trades with the United States or China.",
+      "Because exports are excluded from national economic statistics."
+    ],
+    "answer_index": 0,
+    "explanation": "The semiconductor boom is concentrated in particular companies and industries, while wages, household debt, prices, and consumption may improve more slowly."
+  },
+  "one_sentence": "AI investment is pulling the four economies closer through trade, but the benefits are spreading unevenly from companies to households.",
+  "sources": [
+    {
+      "name": "U.S. Bureau of Economic Analysis",
+      "region": "United States",
+      "title": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026/"
+    },
+    {
+      "name": "The Associated Press",
+      "region": "United States",
+      "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
+      "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
+    },
+    {
+      "name": "Reuters via Investing.com",
+      "region": "China",
+      "title": "China’s factory slump likely extends to November despite solid exports",
+      "url": "https://www.investing.com/news/economic-indicators/chinas-factory-slump-likely-extends-to-november-despite-solid-exports-5053040"
+    },
+    {
+      "name": "Reuters via Investing.com",
+      "region": "Japan",
+      "title": "Japan exports set record in October on strong chip-related demand",
+      "url": "https://www.investing.com/news/economic-indicators/japan-exports-set-record-in-october-on-strong-chiprelated-demand-5034426"
+    },
+    {
+      "name": "Yonhap News Agency",
+      "region": "South Korea",
+      "title": "BOK sharply raises 2027 growth forecast to 4.1 pct on AI chip boom",
+      "url": "https://en.yna.co.kr/view/AEN20261126001852320"
+    }
+  ]
+}
