@@ -1,0 +1,144 @@
+{
+  "date_iso": "2026-11-30",
+  "date_display": "November 30, 2026",
+  "headline": "Manufacturing Meets a More Political World",
+  "dek": "The United States remains resilient, while China, Japan, and South Korea reveal different pressures across Asia’s industrial economy.",
+  "read_time": "8 min",
+  "story_title": "A Four-Way Economic Snapshot: Growth, Trade, and Factory Pressure",
+  "story_html": "<p><strong>United States 🇺🇸</strong> enters the week from a position of relative strength. Revised data showed that real GDP expanded at a 4.3% annualized pace in the third quarter, the fastest growth in three years. Consumer spending and artificial-intelligence investment were major supports. Yet the picture is not entirely comfortable: inflation accelerated in October, and tariffs are adding another potential source of price pressure. The Federal Reserve therefore faces a difficult trade-off—cool demand enough to contain inflation without damaging investment or employment. The U.S. economy is still expanding, but its trade policy is making production costs and supply-chain decisions less predictable. ([investing.com](https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840?utm_source=openai))</p><p><strong>China 🇨🇳</strong> presents the clearest sign of industrial weakness. The official manufacturing PMI rose slightly to 49.4 in November from 49.3 in October, but it remained below the 50-point threshold that separates expansion from contraction. The National Bureau of Statistics attributed the fragile reading to weak domestic demand and elevated production costs. This matters beyond China’s borders because manufacturers in neighboring economies depend heavily on Chinese orders, components, and final demand. At the same time, Washington’s new tariff plans frame Chinese industrial overcapacity as a strategic problem, increasing uncertainty over future market access. Beijing, in contrast, must support growth without relying indefinitely on exports. ([stats.gov.cn](https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> is also showing a softer factory pulse, although its situation is not identical to China’s. Industrial production fell 1.6% month on month in October, reversing part of September’s increase. The decline was linked to weaker output in areas including semiconductor-production machinery and aircraft-related components. Manufacturers expect some recovery in November, but the data underline how sensitive Japan remains to the global investment cycle. Japan is simultaneously trying to rebuild strategic industries, especially advanced manufacturing, while navigating a more confrontational trade environment. The result is a policy balancing act: public support may strengthen industrial capacity over time, but near-term output can still be volatile. ([straitstimes.com](https://www.straitstimes.com/business/japans-october-factory-output-unexpectedly-dips-after-inventory-buildup?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> recorded the sharpest monthly setback among the Asian economies discussed here. October industrial output dropped 3.6% from September, while total industrial production fell 2.1%; retail sales also declined 4.2%. These figures followed a powerful September rebound, so they do not prove that Korea has entered a prolonged downturn. Nevertheless, they show the vulnerability of an export-led economy whose performance depends on semiconductors, automobiles, and external demand. The common theme across all four economies is therefore not a synchronized recession. It is the growing politicization of manufacturing: interest rates, tariffs, subsidies, and supply-chain security are increasingly shaping business decisions alongside ordinary market demand. ([english.mofe.go.kr](https://english.mofe.go.kr/gn/selectTbGraphicNewsDtl.do?boardCd=G0001&seq=4378&utm_source=openai))</p>",
+  "b2_summary": "The four economies are moving in different directions. The United States is growing quickly, but high inflation and tariffs could create pressure. China’s manufacturing PMI stayed below 50, showing continued contraction caused by weak domestic demand and high costs. Japan’s factory output fell 1.6% in October, although some recovery is expected. South Korea’s industrial output dropped sharply after a strong September. The main connection is that manufacturing is becoming more political. Tariffs, subsidies, interest rates, and supply-chain security now influence companies almost as much as consumer demand and normal business cycles.",
+  "vocabulary": [
+    {
+      "term": "annualized pace",
+      "meaning": "한 분기의 성장률이 1년 동안 계속된다고 가정해 계산한 속도 (연율 환산 성장률)"
+    },
+    {
+      "term": "trade-off",
+      "meaning": "하나를 개선하려면 다른 것을 어느 정도 포기해야 하는 어려운 선택 (상충관계)"
+    },
+    {
+      "term": "elevated",
+      "meaning": "평소보다 높은, 특히 비용이나 가격이 높은 (상승한)"
+    },
+    {
+      "term": "market access",
+      "meaning": "특정 나라의 기업이 다른 나라 시장에서 상품을 팔 수 있는 기회 (시장 접근성)"
+    },
+    {
+      "term": "overcapacity",
+      "meaning": "수요보다 생산 능력이 지나치게 큰 상태 (과잉 생산능력)"
+    },
+    {
+      "term": "industrial output",
+      "meaning": "공장과 산업 부문이 실제로 생산한 양 (산업 생산량)"
+    },
+    {
+      "term": "export-led economy",
+      "meaning": "수출이 경제성장과 기업 활동을 크게 이끄는 경제 (수출 주도 경제)"
+    },
+    {
+      "term": "synchronized recession",
+      "meaning": "여러 나라가 거의 동시에 경기침체에 빠지는 현상 (동조적 경기침체)"
+    },
+    {
+      "term": "supply-chain security",
+      "meaning": "부품과 원자재 공급이 끊기지 않도록 보호하는 정책과 전략 (공급망 안보)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "enter the week from a position of relative strength",
+      "meaning": "비교적 강한 상태에서 한 주를 시작하다",
+      "example": "The economy enters the week from a position of relative strength, despite inflation concerns.",
+      "type": "phrase"
+    },
+    {
+      "term": "remain below the threshold",
+      "meaning": "기준선이나 한계치 아래에 머물다",
+      "example": "The manufacturing index remained below the threshold for expansion.",
+      "type": "phrase"
+    },
+    {
+      "term": "underline how sensitive something remains to",
+      "meaning": "무언가가 여전히 ~에 얼마나 민감한지 강조하다",
+      "example": "The data underline how sensitive exports remain to global demand.",
+      "type": "phrase"
+    },
+    {
+      "term": "alongside ordinary market demand",
+      "meaning": "일반적인 시장 수요와 함께",
+      "example": "Policy decisions now matter alongside ordinary market demand.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "Strong GDP growth, persistent inflation, and tariff-related uncertainty."
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Manufacturing PMI remains below 50 as domestic demand stays weak."
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "Factory output falls, exposing sensitivity to global investment demand."
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Industrial production retreats after a sharp September rebound."
+    }
+  ],
+  "common_theme": "Manufacturing is becoming increasingly shaped by trade policy, industrial strategy, and supply-chain security—not only by normal market demand.",
+  "concept": {
+    "title": "What is a PMI?",
+    "explanation": "A Purchasing Managers’ Index is a monthly survey of business conditions. A reading above 50 usually means activity is expanding, while a reading below 50 suggests contraction. It is not the same as GDP, but it can provide an early signal about the direction of the economy."
+  },
+  "quiz": {
+    "question": "Which economy recorded a manufacturing PMI below 50 in November?",
+    "options": [
+      "United States",
+      "China",
+      "South Korea"
+    ],
+    "answer_index": 1,
+    "explanation": "China’s official manufacturing PMI was 49.4, indicating contraction because it remained below 50."
+  },
+  "one_sentence": "Today’s lesson: When factories slow, policy decisions can matter almost as much as customer demand.",
+  "sources": [
+    {
+      "name": "Reuters via Investing.com",
+      "region": "United States",
+      "title": "US economy roars ahead in third quarter, inflation remains high in October",
+      "url": "https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840"
+    },
+    {
+      "name": "National Bureau of Statistics of China",
+      "region": "China",
+      "title": "2026年11月中国采购经理指数运行情况",
+      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html"
+    },
+    {
+      "name": "The Straits Times",
+      "region": "Japan",
+      "title": "Japan factory output dips after inventory buildup",
+      "url": "https://www.straitstimes.com/business/japans-october-factory-output-unexpectedly-dips-after-inventory-buildup"
+    },
+    {
+      "name": "Ministry of Finance and Economy, Republic of Korea",
+      "region": "South Korea",
+      "title": "Economic Trends in the Republic of Korea, October 2026",
+      "url": "https://english.mofe.go.kr/gn/selectTbGraphicNewsDtl.do?boardCd=G0001&seq=4378"
+    },
+    {
+      "name": "Associated Press",
+      "region": "United States, China, Japan, South Korea",
+      "title": "China and other US trading partners hit back at Trump's new tariff plans",
+      "url": "https://apnews.com/article/b94a693004ad8f9b5e78f7aafb196a71"
+    }
+  ]
+}
