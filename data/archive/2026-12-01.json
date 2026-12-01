@@ -1,0 +1,154 @@
+{
+  "date_iso": "2026-12-01",
+  "date_display": "December 1, 2026",
+  "headline": "The AI boom is strengthening trade ties—and sharpening economic risks",
+  "dek": "A powerful semiconductor cycle is lifting South Korea and parts of the U.S. market, while China-related restrictions and Japan’s policy shift complicate the outlook.",
+  "read_time": "8 min",
+  "story_title": "Four economies, one semiconductor story",
+  "story_html": "<p><strong>United States 🇺🇸</strong> — Wall Street entered December on firmer footing as technology shares, especially chipmakers, extended an AI-led rebound. The Nasdaq gained 1.4% on Monday, while the 10-year Treasury yield held near 4.94%. That combination captures the market’s central tension: investors still expect enormous spending on data centers and advanced computing, but higher bond yields can make those projects—and richly valued technology stocks—more expensive to finance. Attention is also turning to the Federal Reserve, with markets expecting another rate increase at its December meeting. ([apnews.com](https://apnews.com/article/8350c15ef1bf5669e44ec0e4163d64f9?utm_source=openai))</p><p><strong>China 🇨🇳</strong> — China presents a more uneven picture. Official manufacturing activity remained below the 50-point threshold that separates expansion from contraction, although the reading improved slightly from October. Weak domestic demand continues to weigh on factories even as high-tech manufacturing performs better. At the same time, Washington issued a sharp warning to American companies operating in China, citing risks to intellectual property, supply chains, employee travel and compliance with U.S. export controls. The message adds regulatory uncertainty to an already complicated commercial relationship. ([apnews.com](https://apnews.com/article/21710f07118ff4fbe4eb261eff941948?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> — Japan’s economy is not moving in exactly the same direction as China’s. October’s seasonally adjusted unemployment rate stayed at 2.4%, indicating a comparatively tight labor market. Meanwhile, investors are increasingly pricing in a possible Bank of Japan rate increase in December. A stronger policy stance could support the yen, but it may also weigh on Japanese equities and raise borrowing costs for households and companies. The Nikkei remained sensitive to movements in U.S. yields and to the global technology trade, showing how closely Japan’s domestic policy debate is linked to overseas markets. ([stat.go.jp](https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> — Korea is the clearest beneficiary of the current chip upswing. November exports reached a monthly record of $121.64 billion, while semiconductor exports surged to $62.98 billion, driven by demand for high-bandwidth memory and enterprise solid-state drives used in data centers. The KOSPI also rose as global investors returned to technology shares. Yet the figures reveal a vulnerability as well as a success: when one sector supplies more than half of export growth, the economy becomes highly exposed to a reversal in AI investment or to new trade restrictions. ([apnews.com](https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9))</p><p>The common theme is not a uniform boom, but <strong>the strategic economics of artificial intelligence</strong>. The United States supplies much of the cutting-edge technology and capital; China remains a crucial market and manufacturing power but faces tighter restrictions; Japan is balancing currency and interest-rate normalization; and South Korea is benefiting from extraordinary chip demand. The four economies therefore share an opportunity and a risk. AI investment can lift exports, profits and productivity, but the same sector also intensifies competition over technology, supply chains and national security. Today’s market rally may be broad, but the underlying dependence is becoming narrower.</p>",
+  "b2_summary": "The four economies are connected by the artificial-intelligence chip boom, but their situations are different. U.S. technology stocks rose, although higher bond yields and possible Federal Reserve rate hikes could make borrowing more expensive. China’s factories remain weak overall, and Washington warned U.S. companies about rising business risks there. Japan has a strong labor market and may raise interest rates soon. South Korea recorded its highest-ever monthly exports, mainly because semiconductor sales jumped. The opportunity is strong growth in AI-related industries. The danger is that heavy dependence on chips could make these economies vulnerable to a sudden slowdown or new trade restrictions.",
+  "vocabulary": [
+    {
+      "term": "bond yield",
+      "meaning": "the return investors receive from holding a bond (채권 수익률)"
+    },
+    {
+      "term": "monetary tightening",
+      "meaning": "raising interest rates or reducing financial support to slow inflation (통화 긴축)"
+    },
+    {
+      "term": "regulatory uncertainty",
+      "meaning": "the risk that rules may change or be applied unpredictably (규제 불확실성)"
+    },
+    {
+      "term": "intellectual property",
+      "meaning": "valuable ideas, designs, software or technology owned by a person or company (지식재산권)"
+    },
+    {
+      "term": "supply-chain resilience",
+      "meaning": "the ability of production networks to withstand shocks and recover quickly (공급망 회복력)"
+    },
+    {
+      "term": "high-bandwidth memory",
+      "meaning": "very fast memory used mainly in advanced AI computing systems (고대역폭 메모리, HBM)"
+    },
+    {
+      "term": "rate normalization",
+      "meaning": "moving interest rates back toward a more ordinary level after an unusual period (금리 정상화)"
+    },
+    {
+      "term": "export exposure",
+      "meaning": "how strongly an economy depends on overseas sales (수출 의존도)"
+    },
+    {
+      "term": "valuation",
+      "meaning": "the price investors assign to a company compared with its earnings or assets (기업 가치평가)"
+    },
+    {
+      "term": "threshold",
+      "meaning": "a point at which a new condition begins; here, the level separating growth from contraction (기준선·경계선)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "on firmer footing",
+      "meaning": "in a stronger or more stable position",
+      "example": "The market began the month on firmer footing after technology shares recovered.",
+      "type": "phrase"
+    },
+    {
+      "term": "weigh on",
+      "meaning": "to put pressure on something and make it weaker",
+      "example": "Higher borrowing costs could weigh on corporate investment.",
+      "type": "phrase"
+    },
+    {
+      "term": "price in",
+      "meaning": "to include an expected event in current market prices",
+      "example": "Investors have already priced in a possible December rate hike.",
+      "type": "phrase"
+    },
+    {
+      "term": "a vulnerability as well as a success",
+      "meaning": "something that is both an advantage and a possible weakness",
+      "example": "Heavy chip dependence is a vulnerability as well as a success for Korea.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "AI stocks, Treasury yields and Federal Reserve policy"
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Weak factory activity and rising business risks for foreign firms"
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "Tight labor market and possible Bank of Japan rate hike"
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Record exports led by high-bandwidth-memory chips"
+    }
+  ],
+  "common_theme": "The AI semiconductor cycle is boosting trade and investment while increasing competition over technology, supply chains and economic security.",
+  "concept": {
+    "title": "What is a PMI?",
+    "explanation": "A Purchasing Managers’ Index surveys companies about new orders, production, employment and other business conditions. A reading above 50 usually means activity is expanding; below 50 usually means it is contracting. It is a survey-based signal, not a direct measure of total economic growth."
+  },
+  "quiz": {
+    "question": "Which economy recorded a record monthly export total mainly because semiconductor exports surged?",
+    "options": [
+      "Japan",
+      "South Korea",
+      "China"
+    ],
+    "answer_index": 1,
+    "explanation": "South Korea reported November exports of $121.64 billion, with semiconductor exports reaching $62.98 billion."
+  },
+  "one_sentence": "The AI boom is not simply making economies stronger; it is making their strengths—and their dependencies—more visible.",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "region": "United States / global markets",
+      "title": "World markets are mixed after technology stocks led gains on Wall Street",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
+    },
+    {
+      "name": "Associated Press",
+      "region": "United States / China",
+      "title": "US issues new warning to American companies about risks in China",
+      "url": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0"
+    },
+    {
+      "name": "Reuters",
+      "region": "Asia / global markets",
+      "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+      "url": "https://za.investing.com/news/economy-news/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus-4602462"
+    },
+    {
+      "name": "Associated Press",
+      "region": "China",
+      "title": "China manufacturing contracts as weak domestic spending offsets export demand",
+      "url": "https://apnews.com/article/21710f07118ff4fbe4eb261eff941948"
+    },
+    {
+      "name": "Statistics Bureau of Japan",
+      "region": "Japan",
+      "title": "Labour Force Survey: Monthly Results",
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html"
+    },
+    {
+      "name": "Ministry of Trade, Industry and Energy of the Republic of Korea",
+      "region": "South Korea",
+      "title": "November 2026 export and import trends",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd"
+    }
+  ]
+}

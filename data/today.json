@@ -1,73 +1,77 @@
 {
-  "date_iso": "2026-11-30",
-  "date_display": "November 30, 2026",
-  "headline": "Manufacturing Meets a More Political World",
-  "dek": "The United States remains resilient, while China, Japan, and South Korea reveal different pressures across Asia’s industrial economy.",
+  "date_iso": "2026-12-01",
+  "date_display": "December 1, 2026",
+  "headline": "The AI boom is strengthening trade ties—and sharpening economic risks",
+  "dek": "A powerful semiconductor cycle is lifting South Korea and parts of the U.S. market, while China-related restrictions and Japan’s policy shift complicate the outlook.",
   "read_time": "8 min",
-  "story_title": "A Four-Way Economic Snapshot: Growth, Trade, and Factory Pressure",
-  "story_html": "<p><strong>United States 🇺🇸</strong> enters the week from a position of relative strength. Revised data showed that real GDP expanded at a 4.3% annualized pace in the third quarter, the fastest growth in three years. Consumer spending and artificial-intelligence investment were major supports. Yet the picture is not entirely comfortable: inflation accelerated in October, and tariffs are adding another potential source of price pressure. The Federal Reserve therefore faces a difficult trade-off—cool demand enough to contain inflation without damaging investment or employment. The U.S. economy is still expanding, but its trade policy is making production costs and supply-chain decisions less predictable. ([investing.com](https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840?utm_source=openai))</p><p><strong>China 🇨🇳</strong> presents the clearest sign of industrial weakness. The official manufacturing PMI rose slightly to 49.4 in November from 49.3 in October, but it remained below the 50-point threshold that separates expansion from contraction. The National Bureau of Statistics attributed the fragile reading to weak domestic demand and elevated production costs. This matters beyond China’s borders because manufacturers in neighboring economies depend heavily on Chinese orders, components, and final demand. At the same time, Washington’s new tariff plans frame Chinese industrial overcapacity as a strategic problem, increasing uncertainty over future market access. Beijing, in contrast, must support growth without relying indefinitely on exports. ([stats.gov.cn](https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> is also showing a softer factory pulse, although its situation is not identical to China’s. Industrial production fell 1.6% month on month in October, reversing part of September’s increase. The decline was linked to weaker output in areas including semiconductor-production machinery and aircraft-related components. Manufacturers expect some recovery in November, but the data underline how sensitive Japan remains to the global investment cycle. Japan is simultaneously trying to rebuild strategic industries, especially advanced manufacturing, while navigating a more confrontational trade environment. The result is a policy balancing act: public support may strengthen industrial capacity over time, but near-term output can still be volatile. ([straitstimes.com](https://www.straitstimes.com/business/japans-october-factory-output-unexpectedly-dips-after-inventory-buildup?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> recorded the sharpest monthly setback among the Asian economies discussed here. October industrial output dropped 3.6% from September, while total industrial production fell 2.1%; retail sales also declined 4.2%. These figures followed a powerful September rebound, so they do not prove that Korea has entered a prolonged downturn. Nevertheless, they show the vulnerability of an export-led economy whose performance depends on semiconductors, automobiles, and external demand. The common theme across all four economies is therefore not a synchronized recession. It is the growing politicization of manufacturing: interest rates, tariffs, subsidies, and supply-chain security are increasingly shaping business decisions alongside ordinary market demand. ([english.mofe.go.kr](https://english.mofe.go.kr/gn/selectTbGraphicNewsDtl.do?boardCd=G0001&seq=4378&utm_source=openai))</p>",
-  "b2_summary": "The four economies are moving in different directions. The United States is growing quickly, but high inflation and tariffs could create pressure. China’s manufacturing PMI stayed below 50, showing continued contraction caused by weak domestic demand and high costs. Japan’s factory output fell 1.6% in October, although some recovery is expected. South Korea’s industrial output dropped sharply after a strong September. The main connection is that manufacturing is becoming more political. Tariffs, subsidies, interest rates, and supply-chain security now influence companies almost as much as consumer demand and normal business cycles.",
+  "story_title": "Four economies, one semiconductor story",
+  "story_html": "<p><strong>United States 🇺🇸</strong> — Wall Street entered December on firmer footing as technology shares, especially chipmakers, extended an AI-led rebound. The Nasdaq gained 1.4% on Monday, while the 10-year Treasury yield held near 4.94%. That combination captures the market’s central tension: investors still expect enormous spending on data centers and advanced computing, but higher bond yields can make those projects—and richly valued technology stocks—more expensive to finance. Attention is also turning to the Federal Reserve, with markets expecting another rate increase at its December meeting. ([apnews.com](https://apnews.com/article/8350c15ef1bf5669e44ec0e4163d64f9?utm_source=openai))</p><p><strong>China 🇨🇳</strong> — China presents a more uneven picture. Official manufacturing activity remained below the 50-point threshold that separates expansion from contraction, although the reading improved slightly from October. Weak domestic demand continues to weigh on factories even as high-tech manufacturing performs better. At the same time, Washington issued a sharp warning to American companies operating in China, citing risks to intellectual property, supply chains, employee travel and compliance with U.S. export controls. The message adds regulatory uncertainty to an already complicated commercial relationship. ([apnews.com](https://apnews.com/article/21710f07118ff4fbe4eb261eff941948?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> — Japan’s economy is not moving in exactly the same direction as China’s. October’s seasonally adjusted unemployment rate stayed at 2.4%, indicating a comparatively tight labor market. Meanwhile, investors are increasingly pricing in a possible Bank of Japan rate increase in December. A stronger policy stance could support the yen, but it may also weigh on Japanese equities and raise borrowing costs for households and companies. The Nikkei remained sensitive to movements in U.S. yields and to the global technology trade, showing how closely Japan’s domestic policy debate is linked to overseas markets. ([stat.go.jp](https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> — Korea is the clearest beneficiary of the current chip upswing. November exports reached a monthly record of $121.64 billion, while semiconductor exports surged to $62.98 billion, driven by demand for high-bandwidth memory and enterprise solid-state drives used in data centers. The KOSPI also rose as global investors returned to technology shares. Yet the figures reveal a vulnerability as well as a success: when one sector supplies more than half of export growth, the economy becomes highly exposed to a reversal in AI investment or to new trade restrictions. ([apnews.com](https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9))</p><p>The common theme is not a uniform boom, but <strong>the strategic economics of artificial intelligence</strong>. The United States supplies much of the cutting-edge technology and capital; China remains a crucial market and manufacturing power but faces tighter restrictions; Japan is balancing currency and interest-rate normalization; and South Korea is benefiting from extraordinary chip demand. The four economies therefore share an opportunity and a risk. AI investment can lift exports, profits and productivity, but the same sector also intensifies competition over technology, supply chains and national security. Today’s market rally may be broad, but the underlying dependence is becoming narrower.</p>",
+  "b2_summary": "The four economies are connected by the artificial-intelligence chip boom, but their situations are different. U.S. technology stocks rose, although higher bond yields and possible Federal Reserve rate hikes could make borrowing more expensive. China’s factories remain weak overall, and Washington warned U.S. companies about rising business risks there. Japan has a strong labor market and may raise interest rates soon. South Korea recorded its highest-ever monthly exports, mainly because semiconductor sales jumped. The opportunity is strong growth in AI-related industries. The danger is that heavy dependence on chips could make these economies vulnerable to a sudden slowdown or new trade restrictions.",
   "vocabulary": [
     {
-      "term": "annualized pace",
-      "meaning": "한 분기의 성장률이 1년 동안 계속된다고 가정해 계산한 속도 (연율 환산 성장률)"
+      "term": "bond yield",
+      "meaning": "the return investors receive from holding a bond (채권 수익률)"
     },
     {
-      "term": "trade-off",
-      "meaning": "하나를 개선하려면 다른 것을 어느 정도 포기해야 하는 어려운 선택 (상충관계)"
+      "term": "monetary tightening",
+      "meaning": "raising interest rates or reducing financial support to slow inflation (통화 긴축)"
     },
     {
-      "term": "elevated",
-      "meaning": "평소보다 높은, 특히 비용이나 가격이 높은 (상승한)"
+      "term": "regulatory uncertainty",
+      "meaning": "the risk that rules may change or be applied unpredictably (규제 불확실성)"
     },
     {
-      "term": "market access",
-      "meaning": "특정 나라의 기업이 다른 나라 시장에서 상품을 팔 수 있는 기회 (시장 접근성)"
+      "term": "intellectual property",
+      "meaning": "valuable ideas, designs, software or technology owned by a person or company (지식재산권)"
     },
     {
-      "term": "overcapacity",
-      "meaning": "수요보다 생산 능력이 지나치게 큰 상태 (과잉 생산능력)"
+      "term": "supply-chain resilience",
+      "meaning": "the ability of production networks to withstand shocks and recover quickly (공급망 회복력)"
     },
     {
-      "term": "industrial output",
-      "meaning": "공장과 산업 부문이 실제로 생산한 양 (산업 생산량)"
+      "term": "high-bandwidth memory",
+      "meaning": "very fast memory used mainly in advanced AI computing systems (고대역폭 메모리, HBM)"
     },
     {
-      "term": "export-led economy",
-      "meaning": "수출이 경제성장과 기업 활동을 크게 이끄는 경제 (수출 주도 경제)"
+      "term": "rate normalization",
+      "meaning": "moving interest rates back toward a more ordinary level after an unusual period (금리 정상화)"
     },
     {
-      "term": "synchronized recession",
-      "meaning": "여러 나라가 거의 동시에 경기침체에 빠지는 현상 (동조적 경기침체)"
+      "term": "export exposure",
+      "meaning": "how strongly an economy depends on overseas sales (수출 의존도)"
     },
     {
-      "term": "supply-chain security",
-      "meaning": "부품과 원자재 공급이 끊기지 않도록 보호하는 정책과 전략 (공급망 안보)"
+      "term": "valuation",
+      "meaning": "the price investors assign to a company compared with its earnings or assets (기업 가치평가)"
+    },
+    {
+      "term": "threshold",
+      "meaning": "a point at which a new condition begins; here, the level separating growth from contraction (기준선·경계선)"
     }
   ],
   "expressions": [
     {
-      "term": "enter the week from a position of relative strength",
-      "meaning": "비교적 강한 상태에서 한 주를 시작하다",
-      "example": "The economy enters the week from a position of relative strength, despite inflation concerns.",
+      "term": "on firmer footing",
+      "meaning": "in a stronger or more stable position",
+      "example": "The market began the month on firmer footing after technology shares recovered.",
       "type": "phrase"
     },
     {
-      "term": "remain below the threshold",
-      "meaning": "기준선이나 한계치 아래에 머물다",
-      "example": "The manufacturing index remained below the threshold for expansion.",
+      "term": "weigh on",
+      "meaning": "to put pressure on something and make it weaker",
+      "example": "Higher borrowing costs could weigh on corporate investment.",
       "type": "phrase"
     },
     {
-      "term": "underline how sensitive something remains to",
-      "meaning": "무언가가 여전히 ~에 얼마나 민감한지 강조하다",
-      "example": "The data underline how sensitive exports remain to global demand.",
+      "term": "price in",
+      "meaning": "to include an expected event in current market prices",
+      "example": "Investors have already priced in a possible December rate hike.",
       "type": "phrase"
     },
     {
-      "term": "alongside ordinary market demand",
-      "meaning": "일반적인 시장 수요와 함께",
-      "example": "Policy decisions now matter alongside ordinary market demand.",
+      "term": "a vulnerability as well as a success",
+      "meaning": "something that is both an advantage and a possible weakness",
+      "example": "Heavy chip dependence is a vulnerability as well as a success for Korea.",
       "type": "phrase"
     }
   ],
@@ -75,70 +79,76 @@
     {
       "flag": "🇺🇸",
       "name": "United States",
-      "focus": "Strong GDP growth, persistent inflation, and tariff-related uncertainty."
+      "focus": "AI stocks, Treasury yields and Federal Reserve policy"
     },
     {
       "flag": "🇨🇳",
       "name": "China",
-      "focus": "Manufacturing PMI remains below 50 as domestic demand stays weak."
+      "focus": "Weak factory activity and rising business risks for foreign firms"
     },
     {
       "flag": "🇯🇵",
       "name": "Japan",
-      "focus": "Factory output falls, exposing sensitivity to global investment demand."
+      "focus": "Tight labor market and possible Bank of Japan rate hike"
     },
     {
       "flag": "🇰🇷",
       "name": "South Korea",
-      "focus": "Industrial production retreats after a sharp September rebound."
+      "focus": "Record exports led by high-bandwidth-memory chips"
     }
   ],
-  "common_theme": "Manufacturing is becoming increasingly shaped by trade policy, industrial strategy, and supply-chain security—not only by normal market demand.",
+  "common_theme": "The AI semiconductor cycle is boosting trade and investment while increasing competition over technology, supply chains and economic security.",
   "concept": {
     "title": "What is a PMI?",
-    "explanation": "A Purchasing Managers’ Index is a monthly survey of business conditions. A reading above 50 usually means activity is expanding, while a reading below 50 suggests contraction. It is not the same as GDP, but it can provide an early signal about the direction of the economy."
+    "explanation": "A Purchasing Managers’ Index surveys companies about new orders, production, employment and other business conditions. A reading above 50 usually means activity is expanding; below 50 usually means it is contracting. It is a survey-based signal, not a direct measure of total economic growth."
   },
   "quiz": {
-    "question": "Which economy recorded a manufacturing PMI below 50 in November?",
+    "question": "Which economy recorded a record monthly export total mainly because semiconductor exports surged?",
     "options": [
-      "United States",
-      "China",
-      "South Korea"
+      "Japan",
+      "South Korea",
+      "China"
     ],
     "answer_index": 1,
-    "explanation": "China’s official manufacturing PMI was 49.4, indicating contraction because it remained below 50."
+    "explanation": "South Korea reported November exports of $121.64 billion, with semiconductor exports reaching $62.98 billion."
   },
-  "one_sentence": "Today’s lesson: When factories slow, policy decisions can matter almost as much as customer demand.",
+  "one_sentence": "The AI boom is not simply making economies stronger; it is making their strengths—and their dependencies—more visible.",
   "sources": [
     {
-      "name": "Reuters via Investing.com",
-      "region": "United States",
-      "title": "US economy roars ahead in third quarter, inflation remains high in October",
-      "url": "https://www.investing.com/news/economy-news/us-inflation-rises-further-in-october-5050840"
-    },
-    {
-      "name": "National Bureau of Statistics of China",
-      "region": "China",
-      "title": "2026年11月中国采购经理指数运行情况",
-      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html"
-    },
-    {
-      "name": "The Straits Times",
-      "region": "Japan",
-      "title": "Japan factory output dips after inventory buildup",
-      "url": "https://www.straitstimes.com/business/japans-october-factory-output-unexpectedly-dips-after-inventory-buildup"
-    },
-    {
-      "name": "Ministry of Finance and Economy, Republic of Korea",
-      "region": "South Korea",
-      "title": "Economic Trends in the Republic of Korea, October 2026",
-      "url": "https://english.mofe.go.kr/gn/selectTbGraphicNewsDtl.do?boardCd=G0001&seq=4378"
+      "name": "Associated Press",
+      "region": "United States / global markets",
+      "title": "World markets are mixed after technology stocks led gains on Wall Street",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9"
     },
     {
       "name": "Associated Press",
-      "region": "United States, China, Japan, South Korea",
-      "title": "China and other US trading partners hit back at Trump's new tariff plans",
-      "url": "https://apnews.com/article/b94a693004ad8f9b5e78f7aafb196a71"
+      "region": "United States / China",
+      "title": "US issues new warning to American companies about risks in China",
+      "url": "https://apnews.com/article/us-china-nvidia-huang-15c8a251dd64e1de31eb6e3f72e9b8a0"
+    },
+    {
+      "name": "Reuters",
+      "region": "Asia / global markets",
+      "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+      "url": "https://za.investing.com/news/economy-news/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus-4602462"
+    },
+    {
+      "name": "Associated Press",
+      "region": "China",
+      "title": "China manufacturing contracts as weak domestic spending offsets export demand",
+      "url": "https://apnews.com/article/21710f07118ff4fbe4eb261eff941948"
+    },
+    {
+      "name": "Statistics Bureau of Japan",
+      "region": "Japan",
+      "title": "Labour Force Survey: Monthly Results",
+      "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html"
+    },
+    {
+      "name": "Ministry of Trade, Industry and Energy of the Republic of Korea",
+      "region": "South Korea",
+      "title": "November 2026 export and import trends",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd"
     }
   ]
 }
