@@ -1,0 +1,140 @@
+{
+  "date_iso": "2026-12-03",
+  "date_display": "December 3, 2026",
+  "headline": "A Strong Dollar Tests Asia’s Export Engine",
+  "dek": "U.S. manufacturing remains resilient, while currency pressure and semiconductor demand create mixed signals across China, Japan, and South Korea.",
+  "read_time": "8 min",
+  "story_title": "One Dollar, Four Different Economic Stories",
+  "story_html": "<p><strong>United States 🇺🇸</strong> The latest data point to an economy that is still generating considerable industrial momentum. The Institute for Supply Management’s manufacturing purchasing managers’ index came in at 55.4 for November, marking an eleventh consecutive month of expansion. New demand appears firm, and the result exceeded expectations, reinforcing the view that U.S. growth has not yet lost much of its underlying strength. At the same time, robust data are encouraging markets to expect a more restrictive Federal Reserve stance, which has helped lift the dollar. ([ismworld.org](https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/?utm_source=openai))</p><p><strong>China 🇨🇳</strong> China presents a contrasting but connected story. Its industrial upgrading and export capacity remain powerful, yet the economic effects are being debated. A Chinese economist argued this week that fears of a new “China shock” damaging Western economies have been exaggerated, pointing to relatively strong employment conditions in the United States, Europe, and Japan. The argument does not mean that Chinese competition is harmless: particular manufacturers and industries may still face intense pressure. Rather, it suggests that the macroeconomic consequences are more uneven than the political rhetoric implies. ([scmp.com](https://www.scmp.com/economy/china-economy/article/3376534/economic-data-west-refutes-china-shock-20-narrative-chinese-scholar?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan is feeling the dollar’s strength most visibly through the exchange rate. The yen weakened beyond ¥160 per dollar, a level closely watched by investors because it can trigger speculation about official intervention. Analysts cited by the South China Morning Post expect Tokyo to wait before acting, possibly until after the Federal Open Market Committee meeting next week. A weaker yen can support exporters’ overseas earnings, but it also raises the cost of imported energy, food, and industrial inputs. ([scmp.com](https://www.scmp.com/economy/global-economy/article/3376550/why-japan-may-wait-stepping-yen-weakens-beyond-key-level?pgtype=topic&utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> Korea shows how a strong dollar can coexist with an export boom. November shipments reached a record $121.6 billion, with semiconductor exports surging 259 percent year on year. Exports to both China and the United States rose sharply, partly because of demand connected to artificial-intelligence infrastructure. Yet the won has remained vulnerable to broad dollar strength, even as foreign investors bought Korean shares. The key question is whether chip-led export gains will spread to households and domestic businesses, rather than remain concentrated among major technology firms. ([en.yna.co.kr](https://en.yna.co.kr/view/AEN20261202003200320?utm_source=openai))</p><p><strong>Common theme:</strong> The four economies are being pulled together by two forces: a firmer U.S. dollar and strong demand for advanced technology. But the impact is asymmetric. The United States benefits from resilient demand; China faces scrutiny over industrial competitiveness; Japan confronts imported inflation through a weaker yen; and South Korea enjoys exceptional chip exports while still worrying about domestic consumption. The shared story is therefore not a synchronized boom, but a redistribution of advantages and pressures across the region.</p>",
+  "b2_summary": "The U.S. economy remains strong, especially in manufacturing, and this is supporting the dollar. A stronger dollar puts pressure on the yen and the Korean won. Japan may benefit from better profits for exporters, but imported goods become more expensive. South Korea is enjoying record exports because semiconductor demand is very strong, especially from the AI industry. China is also exporting more, but economists disagree about how much its industrial growth is hurting other countries. The common theme is uneven global growth: technology demand is strong, but currencies and domestic spending are under pressure.",
+  "vocabulary": [
+    {
+      "term": "manufacturing purchasing managers’ index (PMI)",
+      "meaning": "A survey showing whether factory activity is growing or shrinking; 제조업 구매관리자지수"
+    },
+    {
+      "term": "restrictive stance",
+      "meaning": "A policy position designed to slow demand, usually through higher interest rates; 긴축적 입장"
+    },
+    {
+      "term": "industrial upgrading",
+      "meaning": "Moving from low-value production to more advanced and profitable industries; 산업 고도화"
+    },
+    {
+      "term": "macro­economic",
+      "meaning": "Related to the whole economy, not just one company or industry; 거시경제의"
+    },
+    {
+      "term": "official intervention",
+      "meaning": "When a government or central bank buys or sells currency to influence its value; 외환시장 개입"
+    },
+    {
+      "term": "imported inflation",
+      "meaning": "Higher domestic prices caused by more expensive imported goods; 수입 인플레이션"
+    },
+    {
+      "term": "export earnings",
+      "meaning": "Money that companies receive from selling goods or services abroad; 수출 수익"
+    },
+    {
+      "term": "domestic transmission",
+      "meaning": "The process by which gains in one sector spread to households and the wider economy; 국내 파급 경로"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "hold up",
+      "meaning": "Remain stronger or better than expected.",
+      "example": "U.S. manufacturing continues to hold up despite elevated interest rates.",
+      "type": "phrase"
+    },
+    {
+      "term": "come under pressure",
+      "meaning": "Begin to face worsening conditions or stronger opposing forces.",
+      "example": "The yen came under pressure as the dollar strengthened.",
+      "type": "phrase"
+    },
+    {
+      "term": "fuel speculation about",
+      "meaning": "Cause people to guess or debate that something may happen.",
+      "example": "A weaker currency can fuel speculation about government intervention.",
+      "type": "phrase"
+    },
+    {
+      "term": "spread to the wider economy",
+      "meaning": "Reach more sectors, workers, or households beyond the original area.",
+      "example": "Policymakers want semiconductor profits to spread to the wider economy.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "Strong manufacturing and a firmer dollar"
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Export competitiveness and debate over the “China shock”"
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "Yen weakness and possible currency intervention"
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Record semiconductor exports but uneven domestic benefits"
+    }
+  ],
+  "common_theme": "A stronger U.S. dollar and powerful AI-related technology demand are creating uneven gains and pressures across the four economies.",
+  "concept": {
+    "title": "What is imported inflation?",
+    "explanation": "Imported inflation happens when a country’s currency loses value and foreign products become more expensive. For example, if the yen weakens against the dollar, Japan may pay more in yen for oil, food, and machinery priced in dollars. This can raise prices at home even when domestic demand is not especially strong."
+  },
+  "quiz": {
+    "question": "Why can a weaker yen be both helpful and harmful to Japan?",
+    "options": [
+      "It helps exporters but raises the cost of imports.",
+      "It lowers export earnings but makes imports cheaper.",
+      "It automatically reduces interest rates and inflation."
+    ],
+    "answer_index": 0,
+    "explanation": "A weaker yen can increase the yen value of exporters’ overseas revenue, but it also makes imported energy, food, and industrial inputs more expensive."
+  },
+  "one_sentence": "The same strong technology demand that powers Asia’s exports can also expose the region to currency pressure and uneven domestic benefits.",
+  "sources": [
+    {
+      "name": "Institute for Supply Management",
+      "region": "United States",
+      "title": "ISM PMI Reports Roundup: November Manufacturing",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-manufacturing/"
+    },
+    {
+      "name": "South China Morning Post",
+      "region": "Japan",
+      "title": "Why Japan may wait before stepping in as yen weakens beyond key level",
+      "url": "https://www.scmp.com/economy/global-economy/article/3376550/why-japan-may-wait-stepping-yen-weakens-beyond-key-level?pgtype=topic"
+    },
+    {
+      "name": "South China Morning Post",
+      "region": "China",
+      "title": "Economic data in the West refutes ‘China shock 2.0’ narrative",
+      "url": "https://www.scmp.com/economy/china-economy/article/3376534/economic-data-west-refutes-china-shock-20-narrative-chinese-scholar"
+    },
+    {
+      "name": "Yonhap News Agency",
+      "region": "South Korea",
+      "title": "S. Korea close to becoming world’s 4th-largest exporter",
+      "url": "https://en.yna.co.kr/view/AEN20261202003200320"
+    },
+    {
+      "name": "Yonhap News Agency",
+      "region": "South Korea",
+      "title": "S. Korean won steady against U.S. dollar",
+      "url": "https://en.yna.co.kr/view/AEN20261202008800320"
+    }
+  ]
+}
