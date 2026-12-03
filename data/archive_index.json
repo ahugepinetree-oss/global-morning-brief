@@ -1,5 +1,11 @@
 [
   {
+    "date_iso": "2026-12-04",
+    "date_display": "December 4, 2026",
+    "headline": "The AI boom is boosting trade—but splitting economic policy",
+    "file": "data/archive/2026-12-04.json"
+  },
+  {
     "date_iso": "2026-12-03",
     "date_display": "December 3, 2026",
     "headline": "A Strong Dollar Tests Asia’s Export Engine",
