@@ -1,73 +1,73 @@
 {
   "date_iso": "2026-12-04",
   "date_display": "December 4, 2026",
-  "headline": "The AI boom is boosting trade—but splitting economic policy",
-  "dek": "Across the United States, China, Japan, and South Korea, technology demand is reshaping growth, trade, and central-bank decisions. Yet the benefits are uneven.",
+  "headline": "The AI boom is spreading across Asia—but its economic effects are uneven",
+  "dek": "The United States is expanding AI infrastructure, China is promoting domestic technology, Japan is responding to inflation, and South Korea is benefiting from a semiconductor export surge.",
   "read_time": "8 min",
-  "story_title": "Four economies, one chip cycle—and very different pressures",
-  "story_html": "<p><strong>United States 🇺🇸</strong> The American economy is entering December with a resilient labour market but uncomfortable inflation. New unemployment claims fell to 181,000 in the week ending November 28, the lowest level since 1969. That suggests companies are still reluctant to dismiss workers, even as hiring has been relatively cautious. Investors are now watching the November employment report and the Federal Reserve’s next policy meeting. The policy dilemma is straightforward: robust demand supports growth, but inflation—especially the Fed’s preferred personal-consumption measure—remains well above the central bank’s 2% target. ([apnews.com](https://apnews.com/article/e4f86442b550736793527887f84f4cbb?utm_source=openai))</p><p><strong>China 🇨🇳</strong> China presents a contrasting picture. Beijing has strengthened its support for financial markets, but analysts describe the intervention as a safety net rather than a powerful new stimulus programme. That distinction matters: stabilising share prices is not the same as reviving household spending, property investment, or private-sector confidence. At the same time, tighter American scrutiny of Nvidia’s business in China is encouraging demand for domestic chipmakers and equipment suppliers. In other words, technology restrictions are creating pressure, but they are also accelerating China’s effort to reduce dependence on foreign semiconductor technology. ([brecorder.com](https://www.brecorder.com/news/amp/40451897?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan is linked to the same technology cycle through demand for semiconductor-manufacturing equipment and advanced industrial components. However, its immediate macroeconomic story is about inflation and monetary normalisation. Bank of Japan Governor Kazuo Ueda has said that firms’ behaviour is shifting toward raising both wages and prices, while the central bank’s policy rate is already around 1.25%. Markets have therefore assigned a high probability to another rate increase at the December 17–18 meeting. Japan’s challenge is to allow prices and wages to rise sustainably without choking off a recovery that remains moderate. ([boj.or.jp](https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> South Korea is receiving the clearest short-term benefit from the chip boom. November exports reached a record $121.64 billion, while semiconductor exports surged 259% year on year to nearly $63 billion—more than half of total exports. Shipments to China also rose sharply. Yet this strength is highly concentrated: domestic retail sales recently recorded their steepest monthly decline in more than six years, and household interest payments are rising. Korea therefore illustrates the central risk of the current cycle: spectacular export figures can coexist with weak consumer demand and heavy reliance on one strategic industry. ([english.motir.go.kr](https://english.motir.go.kr/eng/article/EATCL0512e0b48?pageIndex=1&utm_source=openai))</p><p><strong>The common theme</strong> is not that all four economies are moving in the same direction. Rather, artificial-intelligence investment and semiconductor trade are linking them in different ways. The United States supplies key technology and faces inflation; China is pushing substitution; Japan benefits from equipment demand while preparing for higher rates; and South Korea is enjoying an export windfall while domestic households remain pressured. The global chip cycle is therefore both a growth engine and a source of vulnerability.</p>",
-  "b2_summary": "The four economies are connected by strong demand for artificial-intelligence technology and semiconductors, but their economic situations are different. The United States has a strong labour market, although inflation remains high. China is supporting its financial markets and encouraging domestic chip production as US restrictions become tighter. Japan is considering another interest-rate increase because wages and prices are rising. South Korea is enjoying record exports because of semiconductor sales, especially to China, but consumers are under pressure from weak retail sales and higher interest payments. The main lesson is that export growth and technology investment do not automatically improve every part of an economy.",
+  "story_title": "Four economies, one technology cycle—and four different policy problems",
+  "story_html": "<p><strong>United States 🇺🇸</strong> — America’s economy is entering December with a curious combination of resilience and caution. Initial unemployment claims fell to 181,000 last week, their lowest level since 1969, although analysts warned that holiday-related seasonal adjustments may have distorted the figure. The November employment report, due later today, is expected to show slower hiring but a still-low unemployment rate. At the same time, Washington is treating artificial intelligence as an industrial and geopolitical priority. President Donald Trump has signed legislation designed to speed up approvals for energy projects and data centers, arguing that abundant electricity and faster construction are essential to competing with China. ([apnews.com](https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb))</p><p><strong>China 🇨🇳</strong> — China’s position is more mixed. A private services survey showed activity expanding faster in November, with the services PMI rising to 51.4 from 50.8. However, employment in the sector fell for the first time since April, while business confidence weakened. That combination suggests that headline activity is improving without producing equally strong gains in jobs or household confidence. Beijing is also encouraging domestic alternatives in strategic technologies, especially semiconductors, as tighter U.S. controls make access to advanced chips more uncertain. The result is a policy balancing act: support growth and technological self-reliance without worsening overcapacity or weak domestic demand.</p><p><strong>Japan 🇯🇵</strong> — Japan is confronting a different consequence of the same global cycle. The yen remains weak, pushing up the cost of imported food, energy, and industrial inputs. Bank of Japan Governor Kazuo Ueda has reinforced expectations that the central bank could raise rates at its December 17–18 meeting. Officials are watching whether inflation reflects durable wage growth or merely the pass-through effects of currency weakness and higher costs. A rate hike could support the yen, but it would also increase borrowing costs for households and companies while the broader economy remains fragile. ([kelo.com](https://kelo.com/2026/12/03/boj-sees-rising-inflation-risks-but-no-wage-price-spiral-sources-say/?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> — Korea is the clearest beneficiary of the current AI hardware boom. November exports reached a record $121.64 billion, while semiconductor exports jumped 264.9 percent to nearly $63 billion. Demand for high-bandwidth memory, enterprise solid-state drives, and equipment for data centers has lifted both export prices and shipment volumes. Korea’s exports to China and the United States also surged, showing that the semiconductor cycle is connecting the region’s two largest economies even amid strategic rivalry. Yet this strength is concentrated: autos and some domestic-demand sectors are performing less impressively than chips. ([english.motir.go.kr](https://english.motir.go.kr/eng/article/EATCLdfa319ada?pageIndex=1))</p><p>The common theme is not simply “AI creates growth.” It is that AI is redirecting investment, trade, energy demand, and industrial policy. The United States is building the infrastructure, Korea is supplying crucial components, China is trying to reduce technological dependence, and Japan is managing the inflationary consequences of a weaker currency. The cycle is powerful, but its benefits are uneven—and each government must decide whether to prioritize growth, price stability, resilience, or strategic autonomy.</p>",
+  "b2_summary": "The United States, China, Japan, and South Korea are being affected by the same AI and semiconductor boom, but in different ways. The U.S. is investing in data centers, energy, and chip production. China’s services sector is growing, but employment and confidence remain weak. Japan is considering another interest-rate increase because a weak yen is raising import prices. South Korea is benefiting most directly: its November exports reached a record level, mainly because of strong semiconductor demand. The main lesson is that technology can boost trade and investment while also creating inflation, job, and policy challenges.",
   "vocabulary": [
     {
-      "term": "resilient",
-      "meaning": "강한 충격을 받아도 잘 버티는; 회복력이 있는 (탄력적인)"
+      "term": "initial unemployment claims",
+      "meaning": "새로 실업급여를 신청한 사람의 수, 즉 해고 흐름을 보여 주는 지표 (신규 실업수당 청구 건수)"
     },
     {
-      "term": "policy dilemma",
-      "meaning": "두 가지 목표가 충돌해 선택이 어려운 상황; 정책적 딜레마"
+      "term": "seasonal adjustment",
+      "meaning": "계절에 따라 반복되는 변화를 통계에서 조정하는 것 (계절 조정)"
     },
     {
-      "term": "stimulus",
-      "meaning": "경제를 살리기 위해 정부나 중앙은행이 제공하는 지원; 경기부양책"
+      "term": "industrial policy",
+      "meaning": "정부가 특정 산업을 전략적으로 지원하는 정책 (산업정책)"
     },
     {
-      "term": "safety net",
-      "meaning": "문제가 커질 때 손실을 막아 주는 보호 장치; 안전망"
+      "term": "domestic demand",
+      "meaning": "한 나라 안에서 소비와 투자가 발생하는 수요 (내수)"
     },
     {
-      "term": "substitution",
-      "meaning": "외국 제품 대신 국내 제품을 사용하는 것; 대체"
+      "term": "overcapacity",
+      "meaning": "상품이나 생산시설이 필요한 수준보다 너무 많은 상태 (공급 과잉)"
     },
     {
-      "term": "monetary normalisation",
-      "meaning": "비정상적으로 낮았던 금리와 통화정책을 정상 수준으로 되돌리는 과정; 통화정책 정상화"
+      "term": "pass-through effects",
+      "meaning": "환율이나 비용 상승이 최종 가격에 전달되는 현상 (비용 전가 효과)"
     },
     {
-      "term": "sustainably",
-      "meaning": "단기간이 아니라 오랫동안 유지될 수 있게; 지속 가능하게"
+      "term": "high-bandwidth memory",
+      "meaning": "AI용 데이터 처리에 적합한 고속 메모리 반도체 (고대역폭 메모리, HBM)"
     },
     {
-      "term": "windfall",
-      "meaning": "예상하지 못한 큰 이익이나 수입; 횡재성 수익"
+      "term": "strategic autonomy",
+      "meaning": "핵심 기술과 공급망을 다른 나라에 지나치게 의존하지 않는 능력 (전략적 자율성)"
     },
     {
-      "term": "concentrated",
-      "meaning": "여러 곳에 분산되지 않고 한 분야에 지나치게 몰린; 집중된"
+      "term": "rate hike",
+      "meaning": "중앙은행이 정책금리를 올리는 것 (금리 인상)"
     }
   ],
   "expressions": [
     {
-      "term": "enter December with",
-      "meaning": "특정한 상황을 지닌 채 새로운 시기나 달을 시작하다",
-      "example": "The economy is entering December with a resilient labour market.",
+      "term": "enter the final weeks of the year",
+      "meaning": "한 해의 마지막 몇 주에 들어가다",
+      "example": "The economy is entering the final weeks of the year with strong exports but weaker hiring.",
       "type": "phrase"
     },
     {
-      "term": "remain well above",
-      "meaning": "어떤 기준보다 훨씬 높은 상태로 계속되다",
-      "example": "Inflation remains well above the central bank’s target.",
+      "term": "a curious combination of",
+      "meaning": "서로 어울릴 것 같지 않은 두 가지가 함께 있는 조합",
+      "example": "The data show a curious combination of resilient growth and cautious business sentiment.",
       "type": "phrase"
     },
     {
-      "term": "assign a high probability to",
-      "meaning": "어떤 일이 일어날 가능성을 높게 평가하다",
-      "example": "Markets assign a high probability to another rate increase.",
+      "term": "reinforce expectations that",
+      "meaning": "~할 것이라는 예상을 더욱 강하게 하다",
+      "example": "The governor’s comments reinforced expectations that rates will rise this month.",
       "type": "phrase"
     },
     {
-      "term": "coexist with",
-      "meaning": "서로 반대처럼 보이는 두 현상이 동시에 존재하다",
-      "example": "Strong exports can coexist with weak consumer demand.",
+      "term": "the clearest beneficiary of",
+      "meaning": "~의 가장 뚜렷한 수혜자",
+      "example": "South Korea is the clearest beneficiary of the AI hardware boom.",
       "type": "phrase"
     }
   ],
@@ -75,70 +75,70 @@
     {
       "flag": "🇺🇸",
       "name": "United States",
-      "focus": "Resilient employment, but inflation complicates the Federal Reserve’s next decision."
+      "focus": "Low layoffs, upcoming jobs data, and faster AI infrastructure construction."
     },
     {
       "flag": "🇨🇳",
       "name": "China",
-      "focus": "Market support and domestic chip substitution amid tighter US technology scrutiny."
+      "focus": "Services growth is improving, but employment and confidence remain weak."
     },
     {
       "flag": "🇯🇵",
       "name": "Japan",
-      "focus": "Rising wages and prices are strengthening expectations of another Bank of Japan rate hike."
+      "focus": "A weak yen is raising inflation pressure and strengthening rate-hike expectations."
     },
     {
       "flag": "🇰🇷",
       "name": "South Korea",
-      "focus": "Record semiconductor exports contrast with weak domestic consumption and higher household interest costs."
+      "focus": "Record exports are being driven by HBM, storage chips, and data-center demand."
     }
   ],
-  "common_theme": "The global AI and semiconductor cycle is connecting the four economies, while distributing its benefits and risks unevenly.",
+  "common_theme": "The AI and semiconductor cycle is redirecting investment, trade, energy demand, and industrial policy across the four economies, while producing uneven effects on jobs, inflation, and domestic demand.",
   "concept": {
-    "title": "Economic concentration",
-    "explanation": "An economy is economically concentrated when too much growth depends on one industry, product, or trading partner. Concentration can produce impressive results during a boom, but it also makes the economy vulnerable if demand, prices, or technology change suddenly."
+    "title": "What is pass-through inflation?",
+    "explanation": "Pass-through inflation happens when a weaker currency or higher production cost moves through the supply chain and eventually raises consumer prices. For example, if the yen loses value, imported oil becomes more expensive in yen, and that can raise transport and food prices in Japan."
   },
   "quiz": {
-    "question": "Which economy currently shows the clearest contrast between record export growth and weak domestic consumption?",
+    "question": "Which economy is currently showing the strongest direct benefit from the AI hardware boom in the brief?",
     "options": [
       "Japan",
       "South Korea",
-      "United States"
+      "China"
     ],
     "answer_index": 1,
-    "explanation": "South Korea reported record November exports driven by semiconductors, while retail sales and household finances remained under pressure."
+    "explanation": "South Korea is benefiting directly from exceptionally strong semiconductor exports, especially high-bandwidth memory and storage products used in AI data centers."
   },
-  "one_sentence": "A technology boom can connect economies through trade while separating them through inflation, interest rates, and household experience.",
+  "one_sentence": "AI is not lifting every economy in the same way: it is a construction boom for the United States, a strategic challenge for China, an inflation problem for Japan, and an export windfall for South Korea.",
   "sources": [
     {
       "name": "Associated Press",
       "region": "United States",
-      "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-      "url": "https://apnews.com/article/e4f86442b550736793527887f84f4cbb"
+      "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment",
+      "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc"
     },
     {
-      "name": "ABC News",
+      "name": "Associated Press",
       "region": "United States",
-      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
-      "url": "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-interest/story?id=138596982"
+      "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+      "url": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb"
     },
     {
-      "name": "Business Recorder / Reuters",
+      "name": "Reuters via Investing.com",
       "region": "China",
-      "title": "China stocks flat as policy-driven rally fades, economic health in focus",
-      "url": "https://www.brecorder.com/news/amp/40451897"
+      "title": "China’s services activity growth quickens, but employment falls, private PMI shows",
+      "url": "https://www.investing.com/news/economy-news/chinas-services-activity-growth-quickens-but-employment-falls-private-pmi-shows-5063055"
     },
     {
-      "name": "Bank of Japan",
+      "name": "Reuters via KELO-AM",
       "region": "Japan",
-      "title": "Speech by Governor Ueda in Nagoya: Japan’s Economy and Monetary Policy",
-      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm"
+      "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+      "url": "https://kelo.com/2026/12/03/boj-sees-rising-inflation-risks-but-no-wage-price-spiral-sources-say/"
     },
     {
-      "name": "Ministry of Trade, Industry and Energy",
+      "name": "Ministry of Trade, Industry and Resources",
       "region": "South Korea",
-      "title": "South Korea’s November 2026 export results",
-      "url": "https://english.motir.go.kr/eng/article/EATCL0512e0b48?pageIndex=1"
+      "title": "Korea’s Exports Soar 100.2% to Record High in November",
+      "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada?pageIndex=1"
     }
   ]
 }
