@@ -1,0 +1,144 @@
+{
+  "date_iso": "2026-12-05",
+  "date_display": "December 5, 2026",
+  "headline": "The AI investment cycle is becoming a four-economy stress test",
+  "dek": "A softer U.S. jobs report and an AI-led market sell-off are forcing investors to reassess how deeply technology spending supports growth across the United States, China, Japan, and South Korea.",
+  "read_time": "8 min",
+  "story_title": "When the AI Boom Meets the Real Economy",
+  "story_html": "<p><strong>United States 🇺🇸</strong> The latest U.S. jobs report delivered a complicated signal: nonfarm employment fell by 6,000 in November, while the unemployment rate edged down to 4.0%. Earlier figures were also revised lower, suggesting that the labour market has less momentum than previously believed. Yet the data are not weak enough to eliminate expectations of another Federal Reserve rate increase in December. At the same time, investors have begun to question whether enormous spending on artificial-intelligence infrastructure can generate profits quickly enough to justify elevated technology valuations. AI-related shares sold off sharply, adding a financial-market warning to the economic debate. ([fidelity.com](https://www.fidelity.com/news/article/top-news?utm_source=openai))</p><p><strong>China 🇨🇳</strong> China is exposed to the same AI cycle, but through a different channel. Its technology industry is simultaneously trying to expand domestic capabilities, preserve access to advanced computing, and navigate tighter scrutiny from Washington. Recent coverage has highlighted new restrictions affecting Chinese humanoid-robot exports and renewed disputes over the business environment. That combination could encourage Beijing to accelerate self-reliance, but it may also raise costs for firms that depend on foreign chips, software, or capital. The important point is that the AI story is not simply about share prices: it is also becoming an industrial-policy contest between the world’s two largest economies. ([scmp.com](https://www.scmp.com/economy/china-economy?module=top_story&pgtype=homepage&utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan illustrates the more constructive side of the theme. Bank of Japan officials say AI-related demand is supporting not only semiconductor companies but also data centres, electricity generation, air-conditioning equipment, and construction. This wider spillover helps explain why corporate investment can remain resilient even while households face pressure from higher energy and raw-material costs. However, stronger demand also matters for monetary policy. If investment and wages continue to hold up, the BOJ may have more room to normalise interest rates, even as officials weigh the risk that tighter policy could slow the recovery. ([boj.or.jp](https://www.boj.or.jp/en/about/press/koen_2026/data/ko261126a1.pdf?utm_source=openai#page=2))</p><p><strong>South Korea 🇰🇷</strong> South Korea sits close to the centre of the global semiconductor chain. The country benefits when demand for memory chips, data-centre equipment, and advanced electronics expands, but it is also vulnerable when investors doubt whether AI spending will translate into sustainable earnings. Seoul is therefore supporting semiconductors, secondary batteries, and other strategic industries while trying to stabilise prices; consumer inflation reached 2.7% year-on-year in November. The four economies are not moving in lockstep, and their policy responses differ. Still, the connecting theme is clear: AI investment has become a major growth engine, but its costs, profits, and geopolitical risks are now being tested at the same time. ([english.mofe.go.kr](https://english.mofe.go.kr/?boardCd=P0002&seq=2057&utm_source=openai))</p>",
+  "b2_summary": "The United States reported a small fall in jobs in November, although unemployment remained low. Investors are also becoming less confident that huge AI investments will produce profits soon. China faces pressure from U.S. technology restrictions and is trying to strengthen its own AI industry. Japan is benefiting from AI demand in semiconductors, data centres, electricity, and construction. South Korea is supported by its chip industry but is vulnerable to a downturn in AI-related investment. These economies are different, but they are connected by one question: can AI spending create lasting economic growth, or are financial markets moving too far ahead of real business results?",
+  "vocabulary": [
+    {
+      "term": "nonfarm employment",
+      "meaning": "일반 농업을 제외한 일자리 수. (비농업 고용)"
+    },
+    {
+      "term": "revise lower",
+      "meaning": "이전에 발표한 수치를 나중에 더 낮게 수정하다. (하향 조정하다)"
+    },
+    {
+      "term": "elevated valuation",
+      "meaning": "기업의 이익이나 자산에 비해 매우 높게 평가된 가격. (고평가된 밸류에이션)"
+    },
+    {
+      "term": "self-reliance",
+      "meaning": "다른 나라에 덜 의존하고 스스로 필요한 기술과 물자를 확보하는 것. (자립)"
+    },
+    {
+      "term": "industrial policy",
+      "meaning": "정부가 특정 산업을 전략적으로 지원하고 육성하는 정책. (산업정책)"
+    },
+    {
+      "term": "spillover",
+      "meaning": "한 산업의 성장 효과가 다른 산업으로 퍼지는 현상. (파급효과)"
+    },
+    {
+      "term": "normalise interest rates",
+      "meaning": "비상时期의 낮은 금리에서 보다 일반적인 수준으로 금리를 되돌리다. (금리 정상화)"
+    },
+    {
+      "term": "strategic industry",
+      "meaning": "국가 안보나 장기 경쟁력 때문에 정부가 중요하게 보는 산업. (전략산업)"
+    },
+    {
+      "term": "sustainable earnings",
+      "meaning": "일시적 유행이 아니라 장기간 유지될 수 있는 기업 이익. (지속 가능한 수익)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "cast doubt on",
+      "meaning": "어떤 전망이나 믿음에 의문을 제기하다.",
+      "example": "The jobs data cast doubt on the strength of the recovery.",
+      "type": "phrase"
+    },
+    {
+      "term": "be exposed to",
+      "meaning": "특정 위험이나 변화의 영향을 받기 쉬운 상태이다.",
+      "example": "Exporters are highly exposed to a slowdown in global demand.",
+      "type": "phrase"
+    },
+    {
+      "term": "hold up",
+      "meaning": "어려운 상황에서도 비교적 잘 버티다.",
+      "example": "Corporate investment has held up despite higher costs.",
+      "type": "phrase"
+    },
+    {
+      "term": "translate into",
+      "meaning": "어떤 투입이나 노력이 실제 결과로 이어지다.",
+      "example": "Investors want to see whether AI spending translates into higher profits.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "A weaker jobs report and doubts about AI valuations complicate the Federal Reserve’s rate outlook."
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "AI development is increasingly tied to technology restrictions, export controls, and industrial self-reliance."
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "AI demand is spreading beyond chips into data centres, power, equipment, and construction."
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "The semiconductor economy benefits from AI demand but remains exposed to a global investment reversal."
+    }
+  ],
+  "common_theme": "AI investment is linking the four economies through trade, semiconductor supply chains, financial markets, and industrial policy—but each economy faces a different risk: weaker labour demand in the United States, technology restrictions in China, inflation and policy normalisation in Japan, and export dependence in South Korea.",
+  "concept": {
+    "title": "What is a spillover effect?",
+    "explanation": "A spillover effect occurs when activity in one industry affects other industries. For example, building AI data centres increases demand not only for chips, but also for electricity, construction, cooling systems, and specialised equipment. Spillovers can make growth stronger, but they can also spread a downturn when investment suddenly slows."
+  },
+  "quiz": {
+    "question": "Why is South Korea especially sensitive to changes in global AI investment?",
+    "options": [
+      "Because it has no major technology companies",
+      "Because its semiconductor and electronics industries are deeply connected to global demand",
+      "Because its central bank controls U.S. interest rates"
+    ],
+    "answer_index": 1,
+    "explanation": "South Korea is a major producer and exporter of semiconductors and electronics, so changes in global AI-related spending can quickly affect its exports, companies, currency, and stock market."
+  },
+  "one_sentence": "The AI boom is no longer just a technology story: it is a test of whether investment, industrial policy, and financial optimism can produce durable growth.",
+  "sources": [
+    {
+      "name": "Reuters via Fidelity",
+      "region": "United States",
+      "title": "Unexpected U.S. jobs slide may not stop Fed hike, but clouds 2027 outlook",
+      "url": "https://www.fidelity.com/news/article/top-news"
+    },
+    {
+      "name": "Associated Press",
+      "region": "United States / Japan / South Korea",
+      "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week",
+      "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
+    },
+    {
+      "name": "South China Morning Post",
+      "region": "China",
+      "title": "China Economy: Latest News and Updates",
+      "url": "https://www.scmp.com/economy/china-economy?module=top_story&pgtype=homepage"
+    },
+    {
+      "name": "Bank of Japan",
+      "region": "Japan",
+      "title": "Speech on Economic Activity and Prices",
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261126a1.pdf"
+    },
+    {
+      "name": "Ministry of Finance and Economy, Republic of Korea",
+      "region": "South Korea",
+      "title": "2026 Emergency Ministerial Meeting on Economic Affairs; November CPI",
+      "url": "https://english.mofe.go.kr/?boardCd=P0002&seq=2057"
+    }
+  ]
+}
