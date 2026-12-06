@@ -1,0 +1,154 @@
+{
+  "date_iso": "2026-12-06",
+  "date_display": "December 6, 2026",
+  "headline": "The AI boom is powerful—but increasingly concentrated",
+  "dek": "Across the United States, China, Japan, and South Korea, artificial-intelligence investment is reshaping trade, interest rates, and economic policy. The benefits are real, but so are the vulnerabilities.",
+  "read_time": "8 min",
+  "story_title": "Four economies, one question: How durable is the AI-led expansion?",
+  "story_html": "<p><strong>United States 🇺🇸</strong> The latest American jobs report offered a mixed signal just before the Federal Reserve’s December policy meeting. Employers cut 6,000 jobs in November, yet the unemployment rate fell to 4.0 percent, partly because the labor force is expanding only slowly. The data suggest that the economy is not collapsing, but that hiring momentum has weakened. For the Fed, the dilemma is uncomfortable: inflation remains above target while employment is losing some energy. A higher policy rate could restrain prices, but it could also undermine business investment in data centers, chips, and other AI infrastructure. ([apnews.com](https://apnews.com/article/960e9cbeb042b9d0ef9607ade6684ae9?utm_source=openai))</p><p><strong>China 🇨🇳</strong> China illustrates the other side of the same theme. Its manufacturing sector contracted for a second consecutive month in November as weak domestic spending offset resilient export demand. Investment in artificial intelligence is providing a bright spot, but it has not yet repaired the broader consumption problem created by the prolonged property downturn. Beijing therefore faces a transmission challenge: advanced technology and industrial upgrading are generating activity, but those gains are not spreading evenly to households. The result is an economy that can remain competitive in strategic sectors while still feeling subdued on the ground. ([apnews.com](https://apnews.com/article/21710f07118ff4fbe4eb261eff941948?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan is being affected through financial conditions rather than a sudden export shock. The yen has remained weak as strong U.S. yields preserve a wide interest-rate gap, even though markets expect the Bank of Japan to raise rates in December. A cheaper yen supports exporters’ overseas earnings, but it also raises the domestic cost of imported energy and food. Japanese officials must therefore balance two objectives: normalizing monetary policy enough to stabilize the currency, while avoiding a rate increase that could weaken already-fragile demand. The policy problem is linked to the American one because decisions in Washington continue to shape Tokyo’s room for maneuver. ([investing.com](https://www.investing.com/news/economy-news/analysisbank-of-japan-faces-pressure-on-messaging-ratehike-plans-from-hawkish-fed-and-strong-dollar-5060384?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> Korea is enjoying the strongest immediate payoff from the AI cycle. November exports reached a record $121.6 billion, with semiconductor shipments soaring 259 percent year on year. The country has now surpassed $1 trillion in annual exports, largely because Korean memory chips are essential to AI servers and data centers. Yet the Bank of Korea has warned that this success is concentrated in a narrow, U.S.-centered supply chain. If American technology companies reduce capital spending, or if memory prices fall, Korea’s export performance could cool quickly. The shared lesson across the four economies is not that the AI boom is imaginary; it is that a boom concentrated in a few firms, technologies, and trade routes can amplify both growth and risk. ([en.yna.co.kr](https://en.yna.co.kr/view/AEN20261201002851320?utm_source=openai))</p>",
+  "b2_summary": "The four economies are all being influenced by the AI investment boom, but in different ways. The United States is seeing weaker hiring while the Federal Reserve considers higher interest rates. China’s exports and AI industries are relatively strong, but domestic consumption remains weak. Japan’s yen is under pressure because U.S. interest rates are high compared with Japanese rates. South Korea is benefiting strongly from record semiconductor exports, but this makes the economy dependent on a small number of products and customers. The common theme is concentration: AI is creating growth, yet it is also increasing exposure to policy changes, weaker demand, and falling chip prices.",
+  "vocabulary": [
+    {
+      "term": "hiring momentum",
+      "meaning": "채용이 계속 늘어나는 힘이나 속도 (고용 증가세)"
+    },
+    {
+      "term": "policy rate",
+      "meaning": "중앙은행이 경제에 영향을 주기 위해 정하는 기준금리 (정책금리)"
+    },
+    {
+      "term": "transmission challenge",
+      "meaning": "정책이나 성장의 효과가 경제 전체로 퍼지기 어려운 문제 (정책 파급의 어려움)"
+    },
+    {
+      "term": "property downturn",
+      "meaning": "부동산 시장이 오랫동안 약해지는 상황 (부동산 경기 하강)"
+    },
+    {
+      "term": "interest-rate gap",
+      "meaning": "두 나라의 금리 차이; 환율과 자금 이동에 영향을 줌 (금리 격차)"
+    },
+    {
+      "term": "normalize monetary policy",
+      "meaning": "비상时期의 낮은 금리에서 일반적인 금리 수준으로 되돌리다 (통화정책 정상화)"
+    },
+    {
+      "term": "capital spending",
+      "meaning": "공장·장비·데이터센터 등에 쓰는 장기 투자 지출 (자본지출)"
+    },
+    {
+      "term": "supply chain concentration",
+      "meaning": "특정 국가·기업·제품에 공급망이 지나치게 의존하는 상태 (공급망 집중)"
+    },
+    {
+      "term": "resilient",
+      "meaning": "충격을 받아도 비교적 잘 버티는 (회복력 있는)"
+    },
+    {
+      "term": "strategic sectors",
+      "meaning": "국가 경쟁력이나 안보에 중요하다고 여겨지는 산업 (전략 산업)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "offer a mixed signal",
+      "meaning": "서로 반대되는 신호를 주다",
+      "example": "The jobs report offered a mixed signal ahead of the Fed meeting.",
+      "type": "phrase"
+    },
+    {
+      "term": "offset weak domestic demand",
+      "meaning": "약한 국내 수요를 상쇄하다",
+      "example": "Strong exports partly offset weak domestic demand.",
+      "type": "phrase"
+    },
+    {
+      "term": "room for maneuver",
+      "meaning": "정책적으로 움직일 수 있는 여지",
+      "example": "Higher U.S. yields reduce Japan’s room for maneuver.",
+      "type": "phrase"
+    },
+    {
+      "term": "amplify both growth and risk",
+      "meaning": "성장과 위험을 모두 확대하다",
+      "example": "A concentrated technology boom can amplify both growth and risk.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "Weaker hiring and the Federal Reserve’s rate dilemma"
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Weak consumption despite resilient exports and AI investment"
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "A weak yen and pressure on Bank of Japan policy"
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Record chip exports and supply-chain concentration"
+    }
+  ],
+  "common_theme": "AI investment is supporting growth across the region, but its benefits are concentrated and increase exposure to interest rates, trade policy, and chip-market cycles.",
+  "concept": {
+    "title": "What is capital spending?",
+    "explanation": "Capital spending is money that companies invest in assets expected to help them produce or earn more in the future—such as factories, servers, chips, machinery, and data centers. AI-related capital spending is currently supporting technology demand, but it can fall sharply if companies become less confident about future profits."
+  },
+  "quiz": {
+    "question": "Why is South Korea especially vulnerable if AI investment slows?",
+    "options": [
+      "Because it imports almost all of its food",
+      "Because a large share of its export growth comes from semiconductors linked to AI infrastructure",
+      "Because the Bank of Japan controls Korean interest rates"
+    ],
+    "answer_index": 1,
+    "explanation": "South Korea’s recent export boom has been heavily driven by memory semiconductors used in AI servers and data centers."
+  },
+  "one_sentence": "The AI boom is lifting all four economies—but the more concentrated the engine, the more carefully policymakers must watch the brakes.",
+  "sources": [
+    {
+      "name": "U.S. Department of Labor",
+      "region": "United States",
+      "title": "The Employment Situation — November 2026",
+      "url": "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf"
+    },
+    {
+      "name": "Associated Press",
+      "region": "China",
+      "title": "China manufacturing contracts as weak domestic spending offsets export demand",
+      "url": "https://apnews.com/article/21710f07118ff4fbe4eb261eff941948"
+    },
+    {
+      "name": "The Japan Times",
+      "region": "Japan",
+      "title": "Yen risks further slide after U.S.-Japan talks as jobs data looms",
+      "url": "https://www.japantimes.co.jp/tag/japanese%20economy/tag/boj/"
+    },
+    {
+      "name": "Yonhap News Agency",
+      "region": "South Korea",
+      "title": "S. Korea's monthly exports hit US$121.6 bln in Nov. on record chip sales",
+      "url": "https://en.yna.co.kr/view/AEN20261201002851320"
+    },
+    {
+      "name": "Yonhap News Agency",
+      "region": "South Korea",
+      "title": "S. Korea's chip export boom increasingly reliant on U.S.-led supply chain: BOK",
+      "url": "https://en.yna.co.kr/view/AEN20261130006700320?section=economy-finance%2Feconomy"
+    },
+    {
+      "name": "Reuters via Investing.com",
+      "region": "Asia-Pacific",
+      "title": "Asia’s factory activity expands, outlook clouded by AI uncertainty",
+      "url": "https://www.investing.com/news/economic-indicators/asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty-5057335"
+    }
+  ]
+}
