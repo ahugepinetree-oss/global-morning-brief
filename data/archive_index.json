@@ -1,5 +1,11 @@
 [
   {
+    "date_iso": "2026-12-11",
+    "date_display": "December 11, 2026",
+    "headline": "The AI boom is powerful—but increasingly expensive",
+    "file": "data/archive/2026-12-11.json"
+  },
+  {
     "date_iso": "2026-12-10",
     "date_display": "December 10, 2026",
     "headline": "The AI boom meets a tougher money cycle",

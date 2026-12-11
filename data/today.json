@@ -1,69 +1,73 @@
 {
-  "date_iso": "2026-12-10",
-  "date_display": "December 10, 2026",
-  "headline": "The AI boom meets a tougher money cycle",
-  "dek": "Across the United States, China, Japan, and South Korea, technology investment is reshaping growth—but central banks and consumers are responding differently.",
+  "date_iso": "2026-12-11",
+  "date_display": "December 11, 2026",
+  "headline": "The AI boom is powerful—but increasingly expensive",
+  "dek": "The United States is tightening policy as AI-related markets wobble, while China and South Korea rely heavily on chip exports. Japan faces imported inflation and a difficult interest-rate choice.",
   "read_time": "8 min",
-  "story_title": "Four economies, one tension: strong technology demand and tighter financial conditions",
-  "story_html": "<p><strong>United States 🇺🇸</strong> — The Federal Reserve raised its benchmark interest rate by 25 basis points to a range of 4.00%–4.25%, its second increase of 2026. Policymakers also signalled that further hikes may be needed in 2027 because inflation remains above target. The decision initially unsettled Wall Street, although technology shares later helped Asian markets recover. The central tension is clear: artificial-intelligence investment is supporting corporate optimism, while higher borrowing costs are making that investment more expensive. ([apnews.com](https://apnews.com/article/2a6a615c765132b891b83eb692974919?utm_source=openai))</p><p><strong>China 🇨🇳</strong> — China is facing a very different inflation problem. Consumer prices rose only 0.6% year on year in November, while food prices fell 3.7%. Producer-price inflation remained much stronger at 5.3%, partly reflecting higher costs for industrial inputs. Official commentary also pointed to rising prices for data-storage equipment, tablets, computers, and mobile phones—evidence that advanced technology is not uniformly deflationary. China therefore has room to support demand, but its policymakers must manage the uneven effects of a manufacturing and technology-led economy. ([stats.gov.cn](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> — Japan is moving in the opposite monetary direction from China. A Reuters survey found that all 70 economists questioned expected the Bank of Japan to raise its policy rate by 25 basis points to 1.5% at its December 17–18 meeting. The likely move reflects persistent inflation and pressure on the yen. Japanese equities nevertheless benefited from enthusiasm for artificial-intelligence companies. This combination—rising technology valuations alongside tighter monetary policy—shows how investors can welcome structural growth while becoming more cautious about short-term financing conditions. ([marketscreener.com](https://www.marketscreener.com/news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-ce7850dbdd8cf12c?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> — South Korea illustrates the export side of the technology cycle most clearly. The Bank of Korea revised third-quarter real GDP growth up to 1.1% quarter on quarter, with strong semiconductor exports and investment playing a major role. The improvement was encouraging, but domestic consumption remained comparatively weak. That imbalance matters: a country can post impressive headline growth while households and smaller businesses still feel financial pressure. Korea’s experience also shows how closely its economic performance is tied to global demand for chips and AI-related infrastructure. ([en.yna.co.kr](https://en.yna.co.kr/view/AEN20261209001152320?section=k-biz%2Findex&utm_source=openai))</p><p><strong>Common theme</strong> — These economies are connected by the semiconductor and AI investment cycle, but they are not experiencing it in the same way. The United States is tightening to contain inflation; Japan is preparing to normalise policy; China has unusually low consumer inflation; and South Korea is benefiting from chip exports while consumption lags. The shared lesson is that strong technology demand does not automatically produce balanced growth. It can lift exports, profits, and stock markets while also widening differences between industries, households, and countries.</p>",
-  "b2_summary": "The United States, China, Japan, and South Korea are all affected by the AI and semiconductor boom, but their economic conditions differ. The US Federal Reserve raised interest rates because inflation remains high. China’s consumer inflation is very low, giving policymakers more room to support demand. Japan may raise rates again to control inflation and support the yen. South Korea’s economy grew faster because of strong chip exports, although household consumption was weaker. The main theme is that technology is creating growth, but higher interest rates and unequal benefits are making the recovery less balanced.",
+  "story_title": "Four economies, one exposed growth engine: the AI semiconductor cycle",
+  "story_html": "<p><strong>1. United States 🇺🇸</strong> The latest market shock shows that the artificial-intelligence boom is no longer being judged only by its technological promise. Investors are increasingly asking whether the enormous cost of data centres, electricity and advanced chips can produce sustainable returns. The S&amp;P 500 fell 2.9% after technology shares sold off, while the Federal Reserve’s latest rate increase reinforced the prospect of tighter financial conditions. Higher borrowing costs raise the hurdle for AI investment and make richly valued technology companies more vulnerable. Washington is also scrutinising whether advanced Nvidia chips reached China, adding a national-security dimension to an already expensive commercial race. ([apnews.com](https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146))</p><p><strong>2. China 🇨🇳</strong> China illustrates the other side of the same cycle: external demand remains remarkably strong even though domestic confidence is weak. November exports jumped 30.2% from a year earlier, and the country’s trade surplus reached $1.16 trillion during the first eleven months. Semiconductors and electric vehicles helped drive shipments, with global AI demand supporting high-tech exports. Yet this strength is uneven. A property downturn, cautious households and elevated savings continue to restrain consumption. In other words, China is exporting products linked to the next technology wave while its own consumers remain reluctant to spend. That imbalance may intensify trade friction with the United States, especially as Washington examines tariffs and technology controls. ([apnews.com](https://apnews.com/article/china-trade-data-surplus-november-a857088a5a5533e859197b230ee71812))</p><p><strong>3. Japan 🇯🇵</strong> Japan is being affected through prices, exchange rates and the semiconductor supply chain. Wholesale inflation accelerated to 7.7% year on year in November, while yen-based import prices climbed 28%. A weak yen makes fuel, raw materials and imported components more expensive, and companies are passing some of those costs on to customers. The Bank of Japan is therefore widely expected to raise its policy rate from 1.25% to 1.5% at its December 17–18 meeting, even though the economy contracted at an annualised 0.8% in the third quarter. Japan’s dilemma is classic stagflation risk: inflation is persistent, but consumption and exports are not especially strong. ([ca.investing.com](https://ca.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5005649))</p><p><strong>4. South Korea 🇰🇷</strong> South Korea remains the clearest beneficiary of the chip upswing. Exports rose 83.4% year on year in the first ten days of December, producing an $11.1 billion trade surplus. Semiconductors were the central driver: shipments reached $18.1 billion, up 243.8%, and accounted for 48.1% of total exports. This performance confirms Korea’s importance in the AI hardware chain, but it also reveals concentration risk. When nearly half of exports come from one category, a slowdown in AI infrastructure spending could quickly affect industrial production, corporate profits and the won. Across the four economies, the common theme is therefore not simply “AI growth,” but dependence on an investment cycle whose financing costs are rising. ([en.yna.co.kr](https://en.yna.co.kr/view/AEN20261211002200320?section=k-biz/index))",
+  "b2_summary": "The AI boom is connecting the four economies in different ways. In the United States, higher interest rates are making expensive AI projects and technology stocks more vulnerable. China is benefiting from strong exports of semiconductors and electric vehicles, although weak domestic consumption remains a problem. Japan faces rising imported inflation because of a weak yen and may raise interest rates again. South Korea is enjoying exceptional export growth because semiconductor shipments have surged. The shared risk is concentration: if companies reduce spending on AI infrastructure, all four economies could feel the effects through trade, investment, currencies or financial markets.",
   "vocabulary": [
     {
-      "term": "benchmark interest rate",
-      "meaning": "기준이 되는 금리; 중앙은행이 시장 금리의 방향을 정하는 정책금리 (기준금리)"
+      "term": "sustainable returns",
+      "meaning": "수익이 계속 유지될 수 있는 상태 (지속 가능한 수익률)"
     },
     {
-      "term": "basis point",
-      "meaning": "금리 변화의 작은 단위; 1 basis point는 0.01%포인트 (베이시스포인트)"
+      "term": "tighter financial conditions",
+      "meaning": "돈을 빌리기 더 어려워지고 비싸진 환경 (긴축적 금융 여건)"
     },
     {
-      "term": "above target",
-      "meaning": "목표 수준보다 높은; 중앙은행이 정한 물가 목표를 웃도는 상태 (목표 초과)"
+      "term": "hurdle",
+      "meaning": "어떤 투자를 하기 위해 넘어야 하는 기준이나 부담 (투자 장애 요인)"
     },
     {
-      "term": "producer-price inflation",
-      "meaning": "기업이 생산 과정에서 지불하는 가격의 상승; 공장 출고 단계의 물가 상승 (생산자물가 상승률)"
+      "term": "trade surplus",
+      "meaning": "수출액이 수입액보다 많은 상태 (무역 흑자)"
     },
     {
-      "term": "policy normalisation",
-      "meaning": "비정상적으로 낮거나 높은 정책을 보통 수준으로 되돌리는 것 (통화정책 정상화)"
+      "term": "domestic confidence",
+      "meaning": "국내 소비자와 기업이 경제를 긍정적으로 보는 정도 (국내 경제 심리)"
     },
     {
-      "term": "structural growth",
-      "meaning": "일시적 현상이 아니라 산업 변화로 장기간 이어질 수 있는 성장 (구조적 성장)"
+      "term": "pass on costs",
+      "meaning": "늘어난 비용을 가격 인상으로 고객에게 전가하다 (비용 전가)"
     },
     {
-      "term": "headline growth",
-      "meaning": "전체 경제성장률처럼 겉으로 보이는 대표 수치; 세부 상황을 모두 보여주지는 않음 (표면적 성장률)"
+      "term": "stagflation risk",
+      "meaning": "경기는 약한데 물가는 오르는 위험 (스태그플레이션 위험)"
     },
     {
-      "term": "domestic consumption",
-      "meaning": "한 나라 안에서 가계와 기업이 물건과 서비스를 사는 것 (내수 소비)"
+      "term": "concentration risk",
+      "meaning": "특정 산업이나 상품에 지나치게 의존해서 생기는 위험 (집중 위험)"
+    },
+    {
+      "term": "investment cycle",
+      "meaning": "투자가 확대되고 축소되는 반복적인 흐름 (투자 사이클)"
     }
   ],
   "expressions": [
     {
-      "term": "signal that further hikes may be needed",
-      "meaning": "추가 금리 인상이 필요할 수 있다는 신호를 보내다",
-      "example": "The central bank signalled that further hikes may be needed if inflation stays elevated.",
+      "term": "be judged by",
+      "meaning": "무엇을 기준으로 평가받다",
+      "example": "The AI boom is now being judged by its financial returns.",
       "type": "phrase"
     },
     {
-      "term": "leave room to support demand",
-      "meaning": "수요를 지원할 여지를 남겨 두다",
-      "example": "Low inflation leaves the government room to support demand.",
+      "term": "drive shipments",
+      "meaning": "수출 물량이나 선적을 이끌다",
+      "example": "Semiconductors helped drive shipments in December.",
       "type": "phrase"
     },
     {
-      "term": "benefit from the technology cycle",
-      "meaning": "기술산업의 경기 흐름에서 혜택을 받다",
-      "example": "Exporters benefited from the technology cycle but faced weaker domestic demand.",
+      "term": "pass costs on to customers",
+      "meaning": "비용을 고객에게 전가하다",
+      "example": "Japanese firms are passing higher import costs on to customers.",
       "type": "phrase"
     },
     {
-      "term": "domestic consumption lags",
-      "meaning": "내수 소비가 뒤처지다",
-      "example": "Industrial output is strong, but domestic consumption lags behind.",
+      "term": "feel the effects through",
+      "meaning": "~을 통해 영향을 체감하다",
+      "example": "Korea could feel the effects through weaker exports.",
       "type": "phrase"
     }
   ],
@@ -71,76 +75,70 @@
     {
       "flag": "🇺🇸",
       "name": "United States",
-      "focus": "Fed rate hike, persistent inflation, and AI investment"
+      "focus": "Higher rates and doubts about the financing of AI infrastructure"
     },
     {
       "flag": "🇨🇳",
       "name": "China",
-      "focus": "Low consumer inflation and uneven technology-price pressures"
+      "focus": "Strong high-tech exports despite weak domestic demand"
     },
     {
       "flag": "🇯🇵",
       "name": "Japan",
-      "focus": "Expected BOJ hike, yen pressure, and AI-linked equities"
+      "focus": "Imported inflation, a weak yen and a possible BOJ rate hike"
     },
     {
       "flag": "🇰🇷",
       "name": "South Korea",
-      "focus": "Chip-led growth alongside weaker domestic consumption"
+      "focus": "Record semiconductor exports and concentration risk"
     }
   ],
-  "common_theme": "The AI and semiconductor boom is supporting growth across the four economies, but monetary policy and domestic demand are diverging sharply.",
+  "common_theme": "The four economies are increasingly exposed to the same AI-driven semiconductor investment cycle, even though the United States finances much of it, China exports high-tech goods, Japan supplies components and equipment, and South Korea manufactures key chips.",
   "concept": {
-    "title": "What is policy normalisation?",
-    "explanation": "Policy normalisation means moving interest rates or other economic policies back toward a more typical level after an unusual period. For example, Japan is considering higher rates after many years of exceptionally low rates, while the US is raising rates to restrain inflation."
+    "title": "What is concentration risk?",
+    "explanation": "Concentration risk means relying too heavily on one customer, product or industry. If that single source weakens, the whole economy or company can suffer quickly. South Korea’s semiconductor-heavy exports are a clear example."
   },
   "quiz": {
-    "question": "Why is South Korea’s recent growth described as less balanced?",
+    "question": "Why could higher U.S. interest rates affect South Korea’s economy?",
     "options": [
-      "Because exports and semiconductor investment were strong, but domestic consumption was weaker.",
-      "Because South Korea stopped exporting semiconductors.",
-      "Because the Bank of Korea cut interest rates to zero."
+      "They can make AI investment more expensive and weaken demand for chips.",
+      "They automatically increase Korean household income.",
+      "They guarantee a stronger Korean won."
     ],
     "answer_index": 0,
-    "explanation": "South Korea’s headline growth improved mainly because of strong chip exports and investment, while household consumption remained relatively weak."
+    "explanation": "Higher rates raise borrowing costs. If companies reduce spending on AI infrastructure, demand for semiconductors—and therefore Korean exports—could weaken."
   },
-  "one_sentence": "The same AI boom that lifts exports can also raise financing costs and widen economic imbalances.",
+  "one_sentence": "The AI boom is lifting all four economies, but its rising financial cost means that strength today could become vulnerability tomorrow.",
   "sources": [
     {
       "name": "Associated Press",
-      "region": "United States / global markets",
-      "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
-      "url": "https://apnews.com/article/2a6a615c765132b891b83eb692974919"
+      "region": "United States",
+      "title": "World shares tumble following a wipeout on Wall Street and Brent crude falls 5%",
+      "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
     },
     {
-      "name": "National Bureau of Statistics of China",
+      "name": "Associated Press",
       "region": "China",
-      "title": "November 2026 Consumer Price Index",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html"
+      "title": "China’s trade surplus reaches $1.16 trillion for the year",
+      "url": "https://apnews.com/article/china-trade-data-surplus-november-a857088a5a5533e859197b230ee71812"
     },
     {
-      "name": "National Bureau of Statistics of China",
-      "region": "China",
-      "title": "Interpretation of November 2026 CPI and PPI data",
-      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html"
-    },
-    {
-      "name": "Reuters via MarketScreener",
+      "name": "Reuters",
       "region": "Japan",
-      "title": "BOJ to raise rates in December and twice more to reach 2% next year",
-      "url": "https://www.marketscreener.com/news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-ce7850dbdd8cf12c"
+      "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
+      "url": "https://ca.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5005649"
     },
     {
       "name": "Yonhap News Agency",
       "region": "South Korea",
-      "title": "Korean economy grows faster than expected in Q3 on strong exports and investment",
-      "url": "https://en.yna.co.kr/view/AEN20261209001152320?section=k-biz%2Findex"
+      "title": "Exports up 83 pct in first 10 days of Dec.",
+      "url": "https://en.yna.co.kr/view/AEN20261211002200320?section=k-biz/index"
     },
     {
-      "name": "Bank of Korea",
+      "name": "The Asia Business Daily",
       "region": "South Korea",
-      "title": "2026 Q3 National Income Statistics",
-      "url": "https://file-cdn.bok.or.kr/portal/ecc2a2b08e274b7fb339e0d956058a6e/2/e2feed2ba00d4e4fbf8d43b80dabead0.pdf"
+      "title": "Cumulative Exports Reach $1.0895 Trillion This Year, Up 65% YoY",
+      "url": "https://view.asiae.co.kr/en/article/economic-general/2026121109473609594"
     }
   ]
 }
