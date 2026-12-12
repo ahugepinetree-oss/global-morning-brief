@@ -1,0 +1,140 @@
+{
+  "date_iso": "2026-12-12",
+  "date_display": "December 12, 2026",
+  "headline": "The AI boom meets tighter money and strategic spending",
+  "dek": "Across the United States, China, Japan, and South Korea, technology investment is still driving policy and growth—but higher financing costs are exposing different vulnerabilities.",
+  "read_time": "8 min",
+  "story_title": "Four economies, one pressure point: who can keep funding the next investment cycle?",
+  "story_html": "<p><strong>United States 🇺🇸</strong> — The Federal Reserve has raised its benchmark interest rate by a quarter point to roughly 4.1% and signalled that further increases may be needed in 2027. The decision reflects concern that inflation remains too persistent, even though economic growth and employment have held up. For markets, the more immediate issue is the cost of financing the artificial-intelligence boom. AI-related shares have come under pressure because investors are questioning whether companies can continue borrowing heavily to build data centres and buy advanced chips. Higher yields make future profits less valuable today, which can sharply reduce the appeal of expensive growth stocks. ([apnews.com](https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b))</p><p><strong>China 🇨🇳</strong> — Beijing is responding to a different version of the same technological challenge. After its Central Economic Work Conference, policymakers emphasised innovation, economic resilience, and faster implementation of existing measures rather than announcing an enormous, traditional stimulus package. Officials are also calling for stronger financial oversight to prevent “blow-ups” while directing finance towards high-quality growth. Analysts cited by the <em>South China Morning Post</em> expect China to prioritise technological self-sufficiency and provide only enough support to stabilise activity. In other words, China appears more willing to channel resources into strategic capabilities than into broad consumer demand. ([scmp.com](https://www.scmp.com/economy/china-economy/article/3377790/beijing-urges-officials-move-quickly-keep-economy-markets-stable?module=latest&pgtype=homepage))</p><p><strong>Japan 🇯🇵</strong> — Japan’s latest economic headline is less about monetary policy than about the fiscal consequences of a harsher security environment. Prime Minister Sanae Takaichi has announced a five-year defence plan worth 66.3 trillion yen, with annual spending eventually reaching about 3% of GDP. The programme includes drones, artificial intelligence, and expanded domestic weapons production. That spending could support industrial capacity and selected manufacturers, but it also increases pressure on Japan’s already stretched public finances. It further illustrates how strategic competition with China and expectations from the United States are influencing economic allocation decisions. ([apnews.com](https://apnews.com/article/japan-takaichi-defense-spending-9ce8b2905c498fc68658a61d1d71f442))</p><p><strong>South Korea 🇰🇷</strong> — Korea is benefiting directly from the investment cycle: exports rose 83.4% year on year during the first ten days of December, while semiconductor shipments surged 243.8%. China and the United States were both major destinations. Yet the country’s stock market fell 5.36% on December 11 as investors worried about AI financing and additional Federal Reserve rate hikes. The contrast is revealing. Korea’s real-economy data show extraordinary chip demand, but its financial markets remain sensitive to the cost of capital and to doubts about whether the AI boom can generate returns quickly enough. The shared theme is therefore not a uniform economic outlook. It is a common dependence on technology investment, combined with increasingly demanding financing conditions.</p>",
+  "b2_summary": "The United States is raising interest rates because inflation remains high. This makes it more expensive to borrow money for AI data centres and other projects. China is focusing on technology and financial stability instead of offering very large stimulus. Japan plans much higher defence spending, including investment in drones and AI. South Korea’s semiconductor exports are booming, especially to China and the United States, but its stock market fell because investors fear higher rates and weaker AI financing. The four economies are not moving in exactly the same direction, but all are being shaped by technology investment and the cost of capital.",
+  "vocabulary": [
+    {
+      "term": "benchmark interest rate",
+      "meaning": "기준이 되는 금리, 즉 다른 대출·채권 금리에 영향을 주는 핵심 금리 (기준금리)"
+    },
+    {
+      "term": "persistent inflation",
+      "meaning": "쉽게 사라지지 않고 계속되는 물가 상승 (지속적 인플레이션)"
+    },
+    {
+      "term": "financing conditions",
+      "meaning": "기업이나 정부가 돈을 빌리기 얼마나 쉬운지 또는 어려운지 (금융 여건)"
+    },
+    {
+      "term": "technological self-sufficiency",
+      "meaning": "핵심 기술을 다른 나라에 의존하지 않고 스스로 확보하는 능력 (기술 자립)"
+    },
+    {
+      "term": "fiscal allocation",
+      "meaning": "정부가 예산을 여러 분야에 나누어 배분하는 방식 (재정 배분)"
+    },
+    {
+      "term": "industrial capacity",
+      "meaning": "상품이나 기술을 생산할 수 있는 국가·기업의 능력 (산업 역량)"
+    },
+    {
+      "term": "capital outflow",
+      "meaning": "투자자금이 한 나라나 시장에서 빠져나가는 현상 (자본 유출)"
+    },
+    {
+      "term": "cost of capital",
+      "meaning": "기업이 투자금을 마련할 때 부담하는 비용, 특히 이자와 투자자의 요구수익률 (자본 비용)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "come under pressure",
+      "meaning": "상승세나 안정성이 약해져 압박을 받다",
+      "example": "AI-related shares came under pressure after investors questioned future profits.",
+      "type": "phrase"
+    },
+    {
+      "term": "hold up",
+      "meaning": "어려운 상황에서도 비교적 잘 견디다",
+      "example": "Employment has held up despite tighter monetary policy.",
+      "type": "phrase"
+    },
+    {
+      "term": "channel resources into",
+      "meaning": "자원이나 자금을 특정 분야에 집중 투입하다",
+      "example": "China is channeling resources into strategic technologies.",
+      "type": "phrase"
+    },
+    {
+      "term": "the cost of capital",
+      "meaning": "투자금을 조달하는 데 드는 비용을 가리키는 뉴스 표현",
+      "example": "The cost of capital is becoming a major constraint on data-centre construction.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "The Fed is keeping rates high as inflation persists, pressuring expensive AI investments."
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Beijing is prioritising technological self-sufficiency and financial stability over broad stimulus."
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "A record defence plan is directing more public resources toward security, AI, and domestic production."
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Semiconductor exports are surging, but markets remain vulnerable to higher rates and AI funding fears."
+    }
+  ],
+  "common_theme": "Technology-led growth is colliding with tighter financing conditions and stronger strategic competition.",
+  "concept": {
+    "title": "Interest-rate transmission",
+    "explanation": "When a central bank raises rates, borrowing usually becomes more expensive. Companies may delay investment, households may reduce spending, and investors may value future profits less highly. The effects often appear first in financial markets and later in the wider economy."
+  },
+  "quiz": {
+    "question": "Why can higher interest rates hurt high-growth AI companies even when demand for their products remains strong?",
+    "options": [
+      "They make future profits less valuable and increase the cost of borrowing for expansion.",
+      "They automatically reduce semiconductor exports to every country.",
+      "They force governments to stop all technology investment."
+    ],
+    "answer_index": 0,
+    "explanation": "Higher rates raise borrowing costs and reduce the present value investors assign to profits expected far in the future."
+  },
+  "one_sentence": "The AI boom is still powerful—but in 2026, the winners may be decided as much by access to affordable capital as by technological ambition.",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "region": "United States / Global markets",
+      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+      "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
+    },
+    {
+      "name": "Associated Press",
+      "region": "United States",
+      "title": "Federal Reserve lifts key interest rate, signals more hikes to come",
+      "url": "https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b"
+    },
+    {
+      "name": "South China Morning Post",
+      "region": "China",
+      "title": "Beijing urges officials to ‘move quickly’ to keep economy, markets stable",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377790/beijing-urges-officials-move-quickly-keep-economy-markets-stable"
+    },
+    {
+      "name": "Associated Press",
+      "region": "Japan",
+      "title": "Japan boosts military spending to record levels",
+      "url": "https://apnews.com/article/9ce8b2905c498fc68658a61d1d71f442"
+    },
+    {
+      "name": "Yonhap News Agency",
+      "region": "South Korea",
+      "title": "(2nd LD) Seoul stocks crash over 5 pct on AI funding fears, Fed rates",
+      "url": "https://en.yna.co.kr/view/AEN20261211005852320?section=economy-finance/economy"
+    }
+  ]
+}
