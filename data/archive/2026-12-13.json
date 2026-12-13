@@ -1,0 +1,150 @@
+{
+  "date_iso": "2026-12-13",
+  "date_display": "December 13, 2026",
+  "headline": "Four economies, one pressure point: growth is becoming geopolitical",
+  "dek": "The United States, China, Japan, and South Korea are being pulled into the same contest over trade, technology, interest rates, and economic security.",
+  "read_time": "8 min",
+  "story_title": "AI, trade and the new geography of economic risk",
+  "story_html": "<p><strong>United States 🇺🇸</strong> The American economy enters a crucial week with two opposing forces in view. The Federal Reserve has raised its policy rate to 4.00–4.25% and signalled that borrowing costs may remain high as inflation stays above target. At the same time, President Donald Trump is preparing to meet China’s Xi Jinping at the G20 summit in Miami, where trade and technology are expected to dominate. Washington wants to protect American industry and restrict the transfer of advanced chips, but businesses also need predictable access to global markets. The result is a policy mix that combines monetary restraint with aggressive industrial and trade intervention. ([federalreserve.gov](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm?v=2&utm_source=openai))</p><p><strong>China 🇨🇳</strong> China is approaching the meeting from a position of formidable export strength but softer domestic demand. Its goods trade surplus reached $1.16 trillion during the first eleven months of 2026, while November exports jumped 30.2% year on year. Artificial-intelligence investment has supported demand for Chinese equipment and components, yet the scale of the surplus is intensifying criticism that China is exporting excess production rather than generating enough consumption at home. Beijing rejects the idea that its trade performance is simply unfair competition. Still, the export boom gives Washington a reason to maintain pressure on Chinese technology and industrial policy, making the apparent trade truce fragile rather than settled. ([apnews.com](https://apnews.com/article/a857088a5a5533e859197b230ee71812?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan faces a different version of the same problem: its currency is absorbing the consequences of global policy divergence. The yen remains weak near the psychologically important ¥160-per-dollar level, partly because American interest rates are expected to stay higher for longer. That weakness supports exporters but raises import costs for households and smaller firms. Officials have warned that intervention could return if the yen falls substantially further, while the Bank of Japan must balance inflation risks against the danger of damaging economic activity. Japan therefore sits between two forces: it wants a stronger currency for price stability, but it also benefits from the competitiveness that a weaker yen can provide. ([investing.com](https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> South Korea is especially exposed to the technology cycle linking all four economies. Its chip-heavy stock market suffered a sharp decline as investors questioned whether the enormous capital spending behind the AI boom can generate adequate returns. Samsung Electronics and SK Hynix were among the companies hit hardest. Korea benefits from American demand for advanced memory chips, but it is also vulnerable to restrictions on technology exports to China and to sudden changes in global risk appetite. The common theme is not a single economic outcome: the United States is tightening, China is exporting, Japan is defending its currency, and Korea is absorbing the volatility. What connects them is that economic policy is increasingly being shaped by strategic dependence, not efficiency alone. ([brecorder.com](https://www.brecorder.com/news/amp/40453161?utm_source=openai))</p>",
+  "b2_summary": "The United States, China, Japan, and South Korea are facing different economic problems, but they are connected by technology and geopolitics. The United States is keeping interest rates high while restricting advanced chip exports. China is enjoying very strong exports, although weak domestic demand remains a concern. Japan is watching the weak yen because it makes imports more expensive. South Korea’s chip companies are vulnerable to doubts about the AI investment boom. The main lesson is that trade, currencies, interest rates, and national security are now closely linked. Economic decisions are no longer based only on efficiency or profits.",
+  "vocabulary": [
+    {
+      "term": "policy restraint",
+      "meaning": "정책으로 경제의 속도를 늦추는 것 (긴축 정책)"
+    },
+    {
+      "term": "industrial intervention",
+      "meaning": "정부가 산업에 직접 개입하는 것 (산업 정책 개입)"
+    },
+    {
+      "term": "trade surplus",
+      "meaning": "수출이 수입보다 많은 상태 (무역수지 흑자)"
+    },
+    {
+      "term": "excess production",
+      "meaning": "시장에서 필요한 것보다 많이 생산하는 것 (과잉 생산)"
+    },
+    {
+      "term": "policy divergence",
+      "meaning": "국가별 정책 방향이 서로 달라지는 것 (정책 차이)"
+    },
+    {
+      "term": "currency intervention",
+      "meaning": "정부나 중앙은행이 환율에 영향을 주는 조치를 하는 것 (외환시장 개입)"
+    },
+    {
+      "term": "risk appetite",
+      "meaning": "투자자가 위험을 감수하려는 정도 (위험 선호)"
+    },
+    {
+      "term": "strategic dependence",
+      "meaning": "안보나 경제에서 특정 국가·기술에 의존하는 상태 (전략적 의존)"
+    },
+    {
+      "term": "capital spending",
+      "meaning": "공장·장비·기술에 쓰는 장기 투자 (자본지출)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "remain high for longer",
+      "meaning": "금리나 비용이 예상보다 오랫동안 높은 상태로 유지되다",
+      "example": "Borrowing costs may remain high for longer.",
+      "type": "phrase"
+    },
+    {
+      "term": "from a position of strength",
+      "meaning": "상대적으로 유리한 위치에서",
+      "example": "China is entering the talks from a position of strength.",
+      "type": "phrase"
+    },
+    {
+      "term": "absorb the consequences",
+      "meaning": "어떤 변화의 결과를 직접 감당하다",
+      "example": "South Korea is absorbing the consequences of the technology sell-off.",
+      "type": "phrase"
+    },
+    {
+      "term": "not settled",
+      "meaning": "아직 해결되거나 확정되지 않은",
+      "example": "The trade truce is fragile and not settled.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "High interest rates, chip controls, and renewed trade talks with China."
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Record-setting exports, a huge trade surplus, and weak domestic demand."
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "A weak yen, import-cost pressure, and possible currency intervention."
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Chip-market volatility and exposure to the global AI investment cycle."
+    }
+  ],
+  "common_theme": "Economic security is replacing pure efficiency as a central force in trade, technology, currencies, and investment.",
+  "concept": {
+    "title": "Policy divergence",
+    "explanation": "Policy divergence means that major economies are moving in different directions. For example, the United States is keeping interest rates high, while Japan is considering how to protect a weak currency. These differences change exchange rates, investment flows, import prices, and corporate competitiveness."
+  },
+  "quiz": {
+    "question": "Why is South Korea particularly exposed to economic changes in the other three economies?",
+    "options": [
+      "Because it depends heavily on technology exports and the global chip cycle",
+      "Because its households spend the most on imported food",
+      "Because its central bank controls the Federal Reserve"
+    ],
+    "answer_index": 0,
+    "explanation": "South Korea is highly dependent on semiconductor exports, so American technology rules, Chinese demand, and global interest rates can quickly affect its companies and markets."
+  },
+  "one_sentence": "The four economies are not moving in the same direction, but they are increasingly moving in response to one another.",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "region": "United States / China",
+      "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+      "url": "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab"
+    },
+    {
+      "name": "Associated Press",
+      "region": "United States",
+      "title": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums",
+      "url": "https://apnews.com/article/2fae2c5c166e7c91132910f8aaa9356c"
+    },
+    {
+      "name": "Associated Press",
+      "region": "China",
+      "title": "China's trade surplus is on track for a record year as November exports soar",
+      "url": "https://apnews.com/article/a857088a5a5533e859197b230ee71812"
+    },
+    {
+      "name": "Federal Reserve",
+      "region": "United States",
+      "title": "The Fed: December 9, 2026 FOMC Projections materials",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm?v=2"
+    },
+    {
+      "name": "Reuters via Investing.com",
+      "region": "Japan",
+      "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
+      "url": "https://www.investing.com/news/economy-news/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-exbojs-shirai-says-5072631"
+    },
+    {
+      "name": "Reuters via Business Recorder",
+      "region": "South Korea",
+      "title": "South Korea shares set for weekly decline on AI selloff",
+      "url": "https://www.brecorder.com/news/amp/40453161"
+    }
+  ]
+}
