@@ -1,0 +1,144 @@
+{
+  "date_iso": "2026-12-14",
+  "date_display": "December 14, 2026",
+  "headline": "Trade Tensions Keep Shaping Asia-Pacific Investment",
+  "dek": "Across the United States, China, Japan, and South Korea, policy uncertainty is becoming an economic variable in its own right.",
+  "read_time": "8 min",
+  "story_title": "Four Economies, One Question: How Much Policy Risk Can Business Absorb?",
+  "story_html": "<p><strong>United States 🇺🇸</strong> The G20 summit in Miami puts the U.S.–China relationship back at the center of the economic agenda. President Donald Trump and President Xi Jinping are expected to discuss a trade truce that is due to expire on January 10, as well as technology controls and critical supply chains. Washington is simultaneously pressing foreign partners on tariffs and advanced-chip security. For American companies, this creates a difficult balance: access to Chinese markets remains valuable, but investment decisions increasingly depend on whether trade rules will change again. ([apnews.com](https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d?utm_source=openai))</p><p><strong>China 🇨🇳</strong> Beijing arrives at the summit with considerable export strength but weaker domestic demand. China’s goods trade surplus reached about $1.16 trillion during the first eleven months of 2026, putting the annual figure on track for another record. That performance supports growth, yet it also intensifies criticism from trading partners, which argue that China is producing more than its consumers can absorb. Domestically, the Ministry of Finance has indicated that local-government special bonds may help clear overdue payments to businesses—a sign that policymakers are trying to repair cash flow and revive private-sector confidence. ([apnews.com](https://apnews.com/article/a857088a5a5533e859197b230ee71812?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan offers a more upbeat picture, at least for now. The Bank of Japan’s December Tankan survey showed business conditions improving across both manufacturing and services. Large manufacturers’ sentiment rose to 27, while the all-industry index increased to 22. However, firms still expect conditions to soften over the coming quarter. The survey also shows why the outlook is mixed: companies remain exposed to exchange-rate movements, imported costs, and uncertain overseas demand. A weaker yen can help exporters, but it also raises the price of energy and other imported inputs. ([boj.or.jp](https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf?utm_source=openai#page=1))</p><p><strong>South Korea 🇰🇷</strong> South Korea illustrates how global uncertainty can appear in financial markets before it becomes visible in production data. According to the Bank of Korea, foreign investors withdrew $15.25 billion from Korean securities in November, including $14.89 billion from equities. The outflow does not prove that investors have lost faith in Korea’s economy; semiconductor exports and artificial-intelligence investment remain important strengths. It does suggest, however, that interest rates, currency expectations, and geopolitical risk are influencing portfolio decisions. The common theme across all four economies is therefore not a synchronized slowdown. It is the growing price of uncertainty: companies and investors are demanding clearer rules before committing capital. ([bok.or.kr](https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400423&menuNo=400423&nttId=11067668&programType=newsDataEng&relate=Y&utm_source=openai))</p>",
+  "b2_summary": "The United States and China are using the G20 summit to manage trade tensions, especially over tariffs, technology, and supply chains. China’s exports are very strong, but its domestic demand is weaker, so Beijing is considering more fiscal support. Japan’s businesses feel more confident, although they expect some cooling next quarter. In South Korea, foreign investors sold a large amount of stocks and bonds in November. The four economies do not share exactly the same economic problem. However, all show how uncertain policies, exchange rates, and geopolitics can influence business investment and financial markets.",
+  "vocabulary": [
+    {
+      "term": "trade truce",
+      "meaning": "A temporary agreement to stop increasing trade conflict or tariffs (무역 휴전)."
+    },
+    {
+      "term": "critical supply chain",
+      "meaning": "A production network that is essential for important goods such as chips or batteries (핵심 공급망)."
+    },
+    {
+      "term": "trade surplus",
+      "meaning": "A situation in which a country exports more goods than it imports (무역 흑자)."
+    },
+    {
+      "term": "domestic demand",
+      "meaning": "Spending by consumers and companies inside a country (국내 수요)."
+    },
+    {
+      "term": "special-purpose bond",
+      "meaning": "A bond issued to raise money for a specific public project or policy goal (특수목적채권)."
+    },
+    {
+      "term": "business sentiment",
+      "meaning": "How confident companies feel about current and future economic conditions (기업 심리)."
+    },
+    {
+      "term": "imported input",
+      "meaning": "A foreign-made material, energy product, or component used in production (수입 생산요소)."
+    },
+    {
+      "term": "portfolio outflow",
+      "meaning": "Money leaving a country’s stocks or bonds when foreign investors sell their holdings (포트폴리오 자금 유출)."
+    },
+    {
+      "term": "commit capital",
+      "meaning": "To decide to invest money in a project or business for a period of time (자본을 투입하다)."
+    }
+  ],
+  "expressions": [
+    {
+      "term": "back at the center of the agenda",
+      "meaning": "Receiving renewed attention in official discussions.",
+      "example": "Trade policy is back at the center of the agenda before the G20 meeting.",
+      "type": "phrase"
+    },
+    {
+      "term": "put pressure on",
+      "meaning": "To force or strongly encourage someone to take action.",
+      "example": "Higher tariffs put pressure on exporters to find new markets.",
+      "type": "phrase"
+    },
+    {
+      "term": "on track for",
+      "meaning": "Likely to achieve a particular result if the current trend continues.",
+      "example": "The country is on track for another record trade surplus.",
+      "type": "phrase"
+    },
+    {
+      "term": "the price of uncertainty",
+      "meaning": "The economic cost created by unclear or changing conditions.",
+      "example": "Higher borrowing costs may be the price of uncertainty.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "G20 diplomacy, tariffs, and technology controls"
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Record exports, weak domestic demand, and fiscal support"
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "Improved business confidence but rising imported costs"
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Foreign portfolio outflows and market sensitivity"
+    }
+  ],
+  "common_theme": "Policy uncertainty is increasingly influencing trade, investment, and capital flows across the four economies.",
+  "concept": {
+    "title": "What is a trade surplus?",
+    "explanation": "A trade surplus happens when a country sells more goods abroad than it buys from other countries. It can support growth and employment, but a very large surplus may create political tension because trading partners may feel that their own industries are being squeezed."
+  },
+  "quiz": {
+    "question": "What is the main shared theme in today’s brief?",
+    "options": [
+      "All four economies are entering a synchronized recession.",
+      "Policy uncertainty is affecting trade and investment decisions.",
+      "All four central banks are cutting interest rates together."
+    ],
+    "answer_index": 1,
+    "explanation": "The stories differ by country, but changing trade rules, currency conditions, geopolitical risk, and investor confidence connect them."
+  },
+  "one_sentence": "When rules become harder to predict, uncertainty itself becomes a cost of doing business.",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "region": "United States",
+      "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+      "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
+    },
+    {
+      "name": "Associated Press",
+      "region": "China",
+      "title": "China’s trade surplus is on track for a record year as November exports soar",
+      "url": "https://apnews.com/article/a857088a5a5533e859197b230ee71812"
+    },
+    {
+      "name": "Bank of Japan",
+      "region": "Japan",
+      "title": "TANKAN (Summary) December 2026",
+      "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+    },
+    {
+      "name": "Bank of Korea",
+      "region": "South Korea",
+      "title": "Financial Market Trends in November 2026",
+      "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400423&menuNo=400423&nttId=11067668&programType=newsDataEng&relate=Y"
+    },
+    {
+      "name": "South China Morning Post",
+      "region": "United States / China",
+      "title": "US-China trade breakthrough ‘unlikely’ at G20 meeting between Xi and Trump, companies say",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377919/us-china-trade-breakthrough-unlikely-g20-meeting-between-xi-and-trump"
+    }
+  ]
+}
