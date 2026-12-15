@@ -1,73 +1,73 @@
 {
-  "date_iso": "2026-12-14",
-  "date_display": "December 14, 2026",
-  "headline": "Trade Tensions Keep Shaping Asia-Pacific Investment",
-  "dek": "Across the United States, China, Japan, and South Korea, policy uncertainty is becoming an economic variable in its own right.",
+  "date_iso": "2026-12-16",
+  "date_display": "December 16, 2026",
+  "headline": "Four economies, four different signals from prices and demand",
+  "dek": "The United States and South Korea are receiving relief from lower energy costs, while China’s consumers remain cautious and Japan’s firms are preparing for a more normal interest-rate environment.",
   "read_time": "8 min",
-  "story_title": "Four Economies, One Question: How Much Policy Risk Can Business Absorb?",
-  "story_html": "<p><strong>United States 🇺🇸</strong> The G20 summit in Miami puts the U.S.–China relationship back at the center of the economic agenda. President Donald Trump and President Xi Jinping are expected to discuss a trade truce that is due to expire on January 10, as well as technology controls and critical supply chains. Washington is simultaneously pressing foreign partners on tariffs and advanced-chip security. For American companies, this creates a difficult balance: access to Chinese markets remains valuable, but investment decisions increasingly depend on whether trade rules will change again. ([apnews.com](https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d?utm_source=openai))</p><p><strong>China 🇨🇳</strong> Beijing arrives at the summit with considerable export strength but weaker domestic demand. China’s goods trade surplus reached about $1.16 trillion during the first eleven months of 2026, putting the annual figure on track for another record. That performance supports growth, yet it also intensifies criticism from trading partners, which argue that China is producing more than its consumers can absorb. Domestically, the Ministry of Finance has indicated that local-government special bonds may help clear overdue payments to businesses—a sign that policymakers are trying to repair cash flow and revive private-sector confidence. ([apnews.com](https://apnews.com/article/a857088a5a5533e859197b230ee71812?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan offers a more upbeat picture, at least for now. The Bank of Japan’s December Tankan survey showed business conditions improving across both manufacturing and services. Large manufacturers’ sentiment rose to 27, while the all-industry index increased to 22. However, firms still expect conditions to soften over the coming quarter. The survey also shows why the outlook is mixed: companies remain exposed to exchange-rate movements, imported costs, and uncertain overseas demand. A weaker yen can help exporters, but it also raises the price of energy and other imported inputs. ([boj.or.jp](https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf?utm_source=openai#page=1))</p><p><strong>South Korea 🇰🇷</strong> South Korea illustrates how global uncertainty can appear in financial markets before it becomes visible in production data. According to the Bank of Korea, foreign investors withdrew $15.25 billion from Korean securities in November, including $14.89 billion from equities. The outflow does not prove that investors have lost faith in Korea’s economy; semiconductor exports and artificial-intelligence investment remain important strengths. It does suggest, however, that interest rates, currency expectations, and geopolitical risk are influencing portfolio decisions. The common theme across all four economies is therefore not a synchronized slowdown. It is the growing price of uncertainty: companies and investors are demanding clearer rules before committing capital. ([bok.or.kr](https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400423&menuNo=400423&nttId=11067668&programType=newsDataEng&relate=Y&utm_source=openai))</p>",
-  "b2_summary": "The United States and China are using the G20 summit to manage trade tensions, especially over tariffs, technology, and supply chains. China’s exports are very strong, but its domestic demand is weaker, so Beijing is considering more fiscal support. Japan’s businesses feel more confident, although they expect some cooling next quarter. In South Korea, foreign investors sold a large amount of stocks and bonds in November. The four economies do not share exactly the same economic problem. However, all show how uncertain policies, exchange rates, and geopolitics can influence business investment and financial markets.",
+  "story_title": "Uneven price pressures complicate the outlook across the Pacific",
+  "story_html": "<p><strong>United States 🇺🇸</strong> — Fresh producer-price data offered the Federal Reserve some limited relief: U.S. wholesale prices fell 0.1% in November, mainly because energy prices dropped sharply. Yet underlying inflation remains uncomfortable, partly because services such as healthcare and finance feed into the Fed’s preferred inflation gauge. The message is mixed rather than reassuring: cheaper energy may slow headline inflation, but persistent service costs could keep monetary policy restrictive for longer. Markets therefore remain sensitive to every inflation reading and to signs that higher borrowing costs are weakening demand. ([apnews.com](https://apnews.com/article/10e4144b7cafa0c7118e7bed8a536383?utm_source=openai))</p><p><strong>China 🇨🇳</strong> — China’s November figures point to a different problem. Industrial production expanded 4.6% year on year, but retail sales rose only 0.5%, suggesting that factories are performing better than households. The National Bureau of Statistics highlighted high-tech manufacturing and services, while broader reporting emphasized the prolonged property downturn and weak employment. In other words, supply-side activity is holding up, but domestic demand is still fragile. China’s economy is becoming increasingly dependent on exports and selected strategic industries, which leaves it exposed if global trade tensions intensify or overseas demand softens. ([stats.gov.cn](https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> — Japan is moving in almost the opposite direction. The Bank of Japan’s December Tankan survey showed strong business sentiment, with large non-manufacturers’ confidence rising to 36 from 35. Firms are also budgeting around a weaker yen than previously expected. That combination—optimistic companies, continuing price pressure and a weak currency—supports the case for gradual monetary-policy normalization. However, the BOJ must avoid tightening so aggressively that it damages household purchasing power or undermines a still-fragile recovery. Its next policy meeting on December 17–18 will therefore be closely watched. ([apnews.com](https://apnews.com/article/ddedf14ec7b6e43e12ea4d7ddd220b57?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> — Korea is benefiting from a sharp fall in imported cost pressure: November import prices declined 4.1% from the previous month as oil prices fell. At the same time, export volumes—especially in semiconductors—continued to expand strongly. This gives Korea an unusually favorable combination of cheaper inputs and powerful external demand, although it also increases dependence on the global technology cycle. Taken together, the four economies show no single regional consensus. The shared theme is transmission: energy, exchange rates, trade and interest rates are passing through each economy differently, producing relief in some areas and pressure in others. ([mbiz.heraldcorp.com](https://mbiz.heraldcorp.com/article/10969143?utm_source=openai))</p>",
+  "b2_summary": "The four economies are receiving different economic signals. In the United States, lower energy prices reduced producer prices, but service inflation remains persistent. China’s factories are growing faster than its consumer spending, partly because households remain cautious during the property downturn. Japan’s companies are optimistic, and a weak yen may encourage the Bank of Japan to continue normalizing interest rates. South Korea is benefiting from cheaper imports and strong semiconductor export volumes. The common theme is that prices, exchange rates and trade are affecting each economy in different ways, so policymakers cannot rely on one simple regional story.",
   "vocabulary": [
     {
-      "term": "trade truce",
-      "meaning": "A temporary agreement to stop increasing trade conflict or tariffs (무역 휴전)."
+      "term": "producer prices",
+      "meaning": "가격을 만드는 단계에서 기업이 받는 가격. (생산자물가)"
     },
     {
-      "term": "critical supply chain",
-      "meaning": "A production network that is essential for important goods such as chips or batteries (핵심 공급망)."
+      "term": "underlying inflation",
+      "meaning": "일시적인 식품·에너지 변동을 빼고 보는 더 지속적인 물가 상승. (기조적 인플레이션)"
     },
     {
-      "term": "trade surplus",
-      "meaning": "A situation in which a country exports more goods than it imports (무역 흑자)."
+      "term": "restrictive monetary policy",
+      "meaning": "대출과 소비를 줄이도록 금리를 높게 유지하는 정책. (긴축적 통화정책)"
     },
     {
       "term": "domestic demand",
-      "meaning": "Spending by consumers and companies inside a country (국내 수요)."
+      "meaning": "한 나라 안에서 가계와 기업이 소비하고 투자하는 수요. (내수)"
     },
     {
-      "term": "special-purpose bond",
-      "meaning": "A bond issued to raise money for a specific public project or policy goal (특수목적채권)."
+      "term": "property downturn",
+      "meaning": "주택과 부동산 시장이 약해지는 상황. (부동산 경기 하강)"
     },
     {
-      "term": "business sentiment",
-      "meaning": "How confident companies feel about current and future economic conditions (기업 심리)."
+      "term": "monetary-policy normalization",
+      "meaning": "비상时期의 매우 낮은 금리에서 보다 일반적인 금리 수준으로 돌아가는 과정. (통화정책 정상화)"
     },
     {
-      "term": "imported input",
-      "meaning": "A foreign-made material, energy product, or component used in production (수입 생산요소)."
+      "term": "imported cost pressure",
+      "meaning": "수입 원자재·에너지 가격이 국내 물가에 주는 상승 압력. (수입발 물가 압력)"
     },
     {
-      "term": "portfolio outflow",
-      "meaning": "Money leaving a country’s stocks or bonds when foreign investors sell their holdings (포트폴리오 자금 유출)."
+      "term": "transmission",
+      "meaning": "금리·환율·유가 같은 변화가 기업과 가계에 전달되는 과정. (정책·가격 파급)"
     },
     {
-      "term": "commit capital",
-      "meaning": "To decide to invest money in a project or business for a period of time (자본을 투입하다)."
+      "term": "external demand",
+      "meaning": "해외 고객과 외국 시장에서 발생하는 수요. (대외 수요)"
     }
   ],
   "expressions": [
     {
-      "term": "back at the center of the agenda",
-      "meaning": "Receiving renewed attention in official discussions.",
-      "example": "Trade policy is back at the center of the agenda before the G20 meeting.",
+      "term": "offer limited relief",
+      "meaning": "문제를 완전히 해결하지는 않지만 부담을 조금 줄이다.",
+      "example": "Lower energy prices offered limited relief to manufacturers.",
       "type": "phrase"
     },
     {
-      "term": "put pressure on",
-      "meaning": "To force or strongly encourage someone to take action.",
-      "example": "Higher tariffs put pressure on exporters to find new markets.",
+      "term": "hold up",
+      "meaning": "어려운 상황에서도 비교적 잘 버티다.",
+      "example": "Industrial production held up despite weak household demand.",
       "type": "phrase"
     },
     {
-      "term": "on track for",
-      "meaning": "Likely to achieve a particular result if the current trend continues.",
-      "example": "The country is on track for another record trade surplus.",
+      "term": "be closely watched",
+      "meaning": "시장이나 전문가들이 매우 주의 깊게 지켜보다.",
+      "example": "The central bank’s next meeting will be closely watched.",
       "type": "phrase"
     },
     {
-      "term": "the price of uncertainty",
-      "meaning": "The economic cost created by unclear or changing conditions.",
-      "example": "Higher borrowing costs may be the price of uncertainty.",
+      "term": "pass through to",
+      "meaning": "변화가 다른 가격이나 경제 주체에 전달되다.",
+      "example": "Higher shipping costs passed through to consumer prices.",
       "type": "phrase"
     }
   ],
@@ -75,70 +75,70 @@
     {
       "flag": "🇺🇸",
       "name": "United States",
-      "focus": "G20 diplomacy, tariffs, and technology controls"
+      "focus": "Energy-led relief in producer prices, but persistent service inflation keeps the Fed cautious."
     },
     {
       "flag": "🇨🇳",
       "name": "China",
-      "focus": "Record exports, weak domestic demand, and fiscal support"
+      "focus": "Industrial activity remains stronger than household consumption amid property and employment concerns."
     },
     {
       "flag": "🇯🇵",
       "name": "Japan",
-      "focus": "Improved business confidence but rising imported costs"
+      "focus": "Optimistic business sentiment and a weak yen support gradual policy normalization."
     },
     {
       "flag": "🇰🇷",
       "name": "South Korea",
-      "focus": "Foreign portfolio outflows and market sensitivity"
+      "focus": "Lower import prices and strong semiconductor export volumes improve the near-term trade picture."
     }
   ],
-  "common_theme": "Policy uncertainty is increasingly influencing trade, investment, and capital flows across the four economies.",
+  "common_theme": "Uneven transmission of energy prices, exchange rates and external demand",
   "concept": {
-    "title": "What is a trade surplus?",
-    "explanation": "A trade surplus happens when a country sells more goods abroad than it buys from other countries. It can support growth and employment, but a very large surplus may create political tension because trading partners may feel that their own industries are being squeezed."
+    "title": "Headline inflation vs. underlying inflation",
+    "explanation": "Headline inflation includes volatile items such as oil and food. Underlying inflation tries to show more persistent price pressure by looking beyond those temporary movements. For example, cheaper oil may reduce headline inflation even while service prices continue rising."
   },
   "quiz": {
-    "question": "What is the main shared theme in today’s brief?",
+    "question": "Why might lower energy prices fail to end inflation concerns in the United States?",
     "options": [
-      "All four economies are entering a synchronized recession.",
-      "Policy uncertainty is affecting trade and investment decisions.",
-      "All four central banks are cutting interest rates together."
+      "Because service prices can remain persistently high",
+      "Because lower energy prices automatically raise interest rates",
+      "Because producer prices measure only exports"
     ],
-    "answer_index": 1,
-    "explanation": "The stories differ by country, but changing trade rules, currency conditions, geopolitical risk, and investor confidence connect them."
+    "answer_index": 0,
+    "explanation": "Energy prices can fall quickly, but service costs may remain elevated and continue feeding into broader inflation measures."
   },
-  "one_sentence": "When rules become harder to predict, uncertainty itself becomes a cost of doing business.",
+  "one_sentence": "The same global forces can create relief for one economy, resilience for another and a policy dilemma for a third.",
   "sources": [
     {
       "name": "Associated Press",
       "region": "United States",
-      "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
-      "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
+      "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+      "url": "https://apnews.com/article/10e4144b7cafa0c7118e7bed8a536383"
     },
     {
-      "name": "Associated Press",
+      "name": "National Bureau of Statistics of China",
       "region": "China",
-      "title": "China’s trade surplus is on track for a record year as November exports soar",
-      "url": "https://apnews.com/article/a857088a5a5533e859197b230ee71812"
+      "title": "National Economy was Generally Stable with Evident Trend of Innovation-Driven and High-Quality Development in November",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html"
     },
     {
       "name": "Bank of Japan",
       "region": "Japan",
-      "title": "TANKAN (Summary) December 2026",
+      "title": "Tankan Summary December 2026",
       "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
     },
     {
-      "name": "Bank of Korea",
-      "region": "South Korea",
-      "title": "Financial Market Trends in November 2026",
-      "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400423&menuNo=400423&nttId=11067668&programType=newsDataEng&relate=Y"
+      "name": "Associated Press",
+      "region": "Japan",
+      "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+      "url": "https://apnews.com/article/ddedf14ec9c94e43e12ea4d7ddd220b57"
     },
     {
-      "name": "South China Morning Post",
-      "region": "United States / China",
-      "title": "US-China trade breakthrough ‘unlikely’ at G20 meeting between Xi and Trump, companies say",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377919/us-china-trade-breakthrough-unlikely-g20-meeting-between-xi-and-trump"
+      "name": "The Korea Herald Business",
+      "region": "South Korea",
+      "title": "Import prices post biggest drop in 5 months as oil tumbles in November",
+      "url": "https://mbiz.heraldcorp.com/article/10969143"
     }
   ]
 }
