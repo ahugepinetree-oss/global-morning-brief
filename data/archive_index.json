@@ -1,5 +1,11 @@
 [
   {
+    "date_iso": "2026-12-17",
+    "date_display": "December 17, 2026",
+    "headline": "Chips, trade truces and the cost of strategic uncertainty",
+    "file": "data/archive/2026-12-17.json"
+  },
+  {
     "date_iso": "2026-12-16",
     "date_display": "December 16, 2026",
     "headline": "AI ambition meets supply-chain reality",
