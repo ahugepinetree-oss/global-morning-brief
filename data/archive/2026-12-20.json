@@ -1,0 +1,148 @@
+{
+  "date_iso": "2026-12-20",
+  "date_display": "December 20, 2026",
+  "headline": "Economic security is reshaping Asia-Pacific trade and capital",
+  "dek": "The United States, China, Japan, and South Korea are pursuing different policies—but all are adjusting to a world where trade, technology, energy, and finance are increasingly linked to national strategy.",
+  "read_time": "8 min",
+  "story_title": "Four Economies, One Pressure: Managing Interdependence",
+  "story_html": "<p><strong>United States 🇺🇸</strong> The American economy is ending the year with surprisingly durable consumer demand. November retail spending was broadly healthy, even though lower gasoline prices reduced spending at filling stations. Inflation, however, remained elevated at 3.7% year on year, leaving households selective rather than uniformly confident. This resilience gives Washington bargaining power, but it also creates a policy dilemma: tariffs and strategic restrictions may protect domestic industries while raising costs for consumers and companies. ([apnews.com](https://apnews.com/article/5e64cc04e2c0a309e88e63e9d3aca818?utm_source=openai))</p><p><strong>China 🇨🇳</strong> Beijing is seeking predictability without abandoning its broader economic-security agenda. China’s Commerce Ministry said its economic teams would work with the United States to extend arrangements reached during earlier consultations, aiming to provide “stable expectations” for businesses. The message is not that the rivalry has ended. Rather, both sides appear willing to compartmentalize some commercial issues—possibly including chips—while continuing to manage disputes over technology, market access, and national security. A truce can reduce uncertainty, but it is not the same as a comprehensive trade agreement. ([english.news.cn](https://english.news.cn/20261217/7ee7b2ddadd341a0be8b6c664efeb4bd/c.html?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan is moving in a different direction. The Bank of Japan raised its policy rate to around 1.5%, the highest level for its overnight rate in roughly three decades. The decision marks another step away from the ultra-loose monetary policy used for years to fight deflation. It suggests that officials now see inflation and wage dynamics as sufficiently persistent to justify higher borrowing costs. The increase may support the yen over time, but it could also restrain household spending and raise financing costs for heavily indebted businesses and the government. ([apnews.com](https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c?utm_source=openai))</p><p><strong>South Korea 🇰🇷</strong> Seoul is responding to American pressure through investment and industrial cooperation. During talks with President Donald Trump, President Lee Jae Myung faced demands related to the bilateral trade surplus, while Korean companies’ proposed investment in the United States—including semiconductors, energy, and shipbuilding—was presented as part of the answer. This reveals the shared theme across the four economies: interdependence is not disappearing, but it is being renegotiated. Washington wants production and capital at home; Beijing wants stable access to foreign markets; Tokyo is normalizing monetary policy; and Seoul is using strategic investment to preserve market access. The result is neither full globalization nor complete decoupling, but managed interdependence shaped by economic security. ([koreatimes.co.kr](https://www.koreatimes.co.kr/amp/foreignaffairs/20261219/white-house-highlights-s-korean-investment-commitments-ahead-of-lee-trump-summit?utm_source=openai))</p>",
+  "b2_summary": "The four economies are changing how they manage international business. In the United States, consumers are still spending, although inflation remains high. China and the United States are trying to extend a trade arrangement, but their technology rivalry continues. Japan has raised interest rates because inflation appears more persistent than before. South Korea is promising more investment in the United States, especially in semiconductors, energy, and shipbuilding, to ease trade tensions. The common pattern is “managed interdependence”: countries still need one another, but they increasingly connect trade and investment decisions with national security.",
+  "vocabulary": [
+    {
+      "term": "durable consumer demand",
+      "meaning": "소비자 지출이 쉽게 약해지지 않는 상태 (지속적인 소비 수요)"
+    },
+    {
+      "term": "compartmentalize",
+      "meaning": "문제를 분야별로 나누어 한쪽의 갈등이 다른 분야로 번지지 않게 하다 (분리 관리하다)"
+    },
+    {
+      "term": "market access",
+      "meaning": "외국 기업이나 상품이 특정 시장에서 판매할 수 있는 기회 (시장 접근권)"
+    },
+    {
+      "term": "monetary policy",
+      "meaning": "중앙은행이 금리와 통화량으로 경제를 조절하는 정책 (통화정책)"
+    },
+    {
+      "term": "ultra-loose",
+      "meaning": "금리가 매우 낮고 돈을 쉽게 빌릴 수 있는 (초완화적인)"
+    },
+    {
+      "term": "financing costs",
+      "meaning": "기업이나 정부가 돈을 빌릴 때 부담하는 비용 (자금조달 비용)"
+    },
+    {
+      "term": "trade surplus",
+      "meaning": "수출액이 수입액보다 많은 상태 (무역 흑자)"
+    },
+    {
+      "term": "economic security",
+      "meaning": "경제 활동을 국가 안보와 연결해 보호하려는 접근 (경제안보)"
+    },
+    {
+      "term": "managed interdependence",
+      "meaning": "서로 의존하지만 위험을 줄이도록 관계를 통제하는 상태 (관리된 상호의존)"
+    },
+    {
+      "term": "decoupling",
+      "meaning": "두 경제의 공급망과 무역 관계를 크게 분리하는 것 (탈동조화·디커플링)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "end the year with",
+      "meaning": "한 해를 특정한 경제 상황으로 마무리하다",
+      "example": "The economy is ending the year with resilient consumer spending.",
+      "type": "phrase"
+    },
+    {
+      "term": "provide stable expectations",
+      "meaning": "기업이 미래를 예측하기 쉽게 만들다",
+      "example": "The agreement is intended to provide stable expectations for businesses.",
+      "type": "phrase"
+    },
+    {
+      "term": "move away from",
+      "meaning": "기존 정책이나 상태에서 벗어나기 시작하다",
+      "example": "Japan is moving away from ultra-loose monetary policy.",
+      "type": "phrase"
+    },
+    {
+      "term": "preserve market access",
+      "meaning": "시장에 계속 들어갈 수 있는 권리를 유지하다",
+      "example": "Seoul is using investment to preserve market access in the United States.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "Resilient consumer spending, but inflation and tariff risks remain."
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Seeking a longer trade truce while managing technology tensions."
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "Raising interest rates as inflation becomes more persistent."
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Using U.S. investment and industrial cooperation to ease trade pressure."
+    }
+  ],
+  "common_theme": "Managed interdependence: trade and investment continue, but economic decisions are increasingly shaped by national security, technology competition, and strategic bargaining.",
+  "concept": {
+    "title": "What is monetary policy?",
+    "explanation": "Monetary policy is how a central bank influences the economy mainly through interest rates. Higher rates usually make borrowing more expensive, which can slow spending and inflation. Lower rates make borrowing cheaper, encouraging consumption and investment."
+  },
+  "quiz": {
+    "question": "Which description best matches “managed interdependence”?",
+    "options": [
+      "Countries completely stop trading with one another.",
+      "Countries remain economically connected but try to control strategic risks.",
+      "Countries allow markets to operate without government involvement."
+    ],
+    "answer_index": 1,
+    "explanation": "Managed interdependence means countries continue trading and investing across borders while placing restrictions or conditions on sensitive areas such as chips, energy, and defense."
+  },
+  "one_sentence": "Globalization is not disappearing; it is being redesigned around security, technology, and bargaining power.",
+  "sources": [
+    {
+      "name": "Associated Press",
+      "region": "United States",
+      "title": "The last Saturday before Christmas means it’s time for millions of people to go shopping",
+      "url": "https://apnews.com/article/5e64cc04e2c0a309e88e63e9d3aca818"
+    },
+    {
+      "name": "Xinhua",
+      "region": "China",
+      "title": "China, U.S. to work for further extension of joint arrangements from Kuala Lumpur economic, trade consultations",
+      "url": "https://english.news.cn/20261217/7ee7b2ddadd341a0be8b6c664efeb4bd/c.html"
+    },
+    {
+      "name": "Bank of Japan",
+      "region": "Japan",
+      "title": "December 18, 2026 Monetary Policy Decision",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "name": "Yonhap News Agency",
+      "region": "South Korea",
+      "title": "Lee says will discuss with Trump what S. Korea can do more for economy, security",
+      "url": "https://m-en.yna.co.kr/view/AEN20261219000651315?section=national%2Fpolitics"
+    },
+    {
+      "name": "The Korea Times",
+      "region": "South Korea",
+      "title": "White House highlights S. Korean investment commitments ahead of Lee-Trump summit",
+      "url": "https://www.koreatimes.co.kr/amp/foreignaffairs/20261219/white-house-highlights-s-korean-investment-commitments-ahead-of-lee-trump-summit"
+    }
+  ]
+}
