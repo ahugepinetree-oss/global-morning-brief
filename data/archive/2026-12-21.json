@@ -1,0 +1,148 @@
+{
+  "date_iso": "2026-12-21",
+  "date_display": "December 21, 2026",
+  "headline": "Four economies, one tension: AI strength meets uneven rates",
+  "dek": "The United States and Japan are tightening policy, China is holding lending rates steady, and South Korea is riding an extraordinary semiconductor export boom.",
+  "read_time": "8 min",
+  "story_title": "Growth is strong in some sectors—but monetary policy is pulling in different directions",
+  "story_html": "<p><strong>United States 🇺🇸</strong> The American economy is entering the final weeks of 2026 with a mixed but resilient profile. Consumers continued to spend relatively strongly in November, although lower gasoline prices made the headline retail-sales figure look weaker than underlying demand. At the same time, the Federal Reserve raised its policy rate in December and signalled that inflation remains too persistent to justify an easy-money approach. The result is a striking contrast: artificial-intelligence investment and household demand are supporting growth, while high borrowing costs are weighing on housing and other interest-sensitive sectors. ([apnews.com](https://apnews.com/article/0af8eb936993c334f83d380ce24efb1c?utm_source=openai))</p><p><strong>China 🇨🇳</strong> China faces almost the reverse policy problem. Its economy remains heavily supported by manufacturing and exports, but domestic demand—especially property-related demand—has been less convincing. The market expected the People’s Bank of China to leave the one-year Loan Prime Rate at 3.00% and the five-year rate at 3.50% for a nineteenth consecutive month. That stance suggests caution: Beijing wants to support activity, but it is not signalling a large new credit stimulus. The country’s challenge is therefore not simply slower growth; it is the difficulty of shifting from export-led momentum toward healthier household consumption. ([investing.com](https://www.investing.com/news/economy-news/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms-5094246?utm_source=openai))</p><p><strong>Japan 🇯🇵</strong> Japan is moving in the opposite direction from China. On December 18, the Bank of Japan lifted its overnight call-rate target to around 1.5%, the highest level in roughly three decades. Officials judged that wage growth, inflationary pressure and stronger nominal activity justified further normalisation, even though energy costs and geopolitical uncertainty remain risks. This matters beyond Japan: higher Japanese yields can reduce the appeal of borrowing cheaply in yen and investing elsewhere, potentially affecting exchange rates and global bond markets. Japan is no longer the clear source of ultra-cheap money that it once was. ([boj.or.jp](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf?utm_source=openai#page=1))</p><p><strong>South Korea 🇰🇷</strong> South Korea illustrates the productive side of the same global adjustment. Customs data showed exports soaring 83.4% year on year in the first ten days of December, with semiconductor shipments up 243.8%. The figures reflect extraordinary demand for memory chips used in AI servers, but they also reveal a vulnerability: growth is becoming unusually dependent on one technology cycle and on foreign demand. Across these four economies, the common theme is not a single synchronized trend. It is divergence beneath an AI-led expansion: the United States and Japan are dealing with inflation and tightening, China is trying to revive domestic demand without excessive stimulus, and South Korea is benefiting from the trade boom while hoping it lasts. ([customs.go.kr](https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186263&nttSnUrl=5a9a536e238b87bf015e68cd2a0317ef&utm_source=openai))</p>",
+  "b2_summary": "The four economies are growing in different ways. The United States still has strong consumer spending and AI investment, but the Federal Reserve is keeping interest rates high because inflation remains a concern. China is relying on exports while household and property demand stay weak, so its central bank is expected to keep lending rates unchanged. Japan has raised interest rates as wages and prices rise. South Korea is benefiting from a huge semiconductor export boom linked to AI servers. The shared theme is divergence: AI is supporting growth, but each economy faces a different policy problem.",
+  "vocabulary": [
+    {
+      "term": "resilient",
+      "meaning": "잘 버티는, 쉽게 약해지지 않는 (경제가 충격에도 견고한)"
+    },
+    {
+      "term": "interest-sensitive",
+      "meaning": "금리에 민감한 (금리 변화에 영향을 크게 받는)"
+    },
+    {
+      "term": "Loan Prime Rate",
+      "meaning": "은행 대출의 기준이 되는 금리 (중국의 주요 대출 기준금리)"
+    },
+    {
+      "term": "domestic demand",
+      "meaning": "국내 수요, 나라 안에서 소비하고 투자하려는 수요"
+    },
+    {
+      "term": "normalisation",
+      "meaning": "정상화 (비정상적으로 낮았던 금리를 일반적인 수준으로 되돌리는 과정)"
+    },
+    {
+      "term": "nominal activity",
+      "meaning": "명목 경제활동 (물가 상승을 포함한 금액 기준의 경제 움직임)"
+    },
+    {
+      "term": "yield",
+      "meaning": "채권 수익률 (채권을 보유할 때 얻는 수익률)"
+    },
+    {
+      "term": "export-led growth",
+      "meaning": "수출 주도 성장 (해외 판매가 경제성장을 이끄는 구조)"
+    },
+    {
+      "term": "vulnerability",
+      "meaning": "취약성, 약점 (충격을 받았을 때 경제가 흔들릴 가능성)"
+    },
+    {
+      "term": "synchronized trend",
+      "meaning": "동조화된 흐름 (여러 나라가 비슷한 방향으로 움직이는 현상)"
+    }
+  ],
+  "expressions": [
+    {
+      "term": "enter the final weeks of the year with",
+      "meaning": "한 해의 마지막 몇 주를 …한 상태로 맞이하다",
+      "example": "The economy enters the final weeks of the year with strong exports but weak housing.",
+      "type": "phrase"
+    },
+    {
+      "term": "justify a tighter policy stance",
+      "meaning": "더 긴축적인 정책을 정당화하다",
+      "example": "Persistent inflation may justify a tighter policy stance.",
+      "type": "phrase"
+    },
+    {
+      "term": "shift from A toward B",
+      "meaning": "A에서 B로 전환하다",
+      "example": "China is trying to shift from export-led growth toward domestic consumption.",
+      "type": "phrase"
+    },
+    {
+      "term": "ride an investment boom",
+      "meaning": "투자 붐의 혜택을 누리다",
+      "example": "Korea is riding an investment boom linked to AI servers.",
+      "type": "phrase"
+    }
+  ],
+  "countries": [
+    {
+      "flag": "🇺🇸",
+      "name": "United States",
+      "focus": "Strong consumption and AI investment, but high rates are pressuring housing."
+    },
+    {
+      "flag": "🇨🇳",
+      "name": "China",
+      "focus": "Export strength contrasts with weak domestic and property demand."
+    },
+    {
+      "flag": "🇯🇵",
+      "name": "Japan",
+      "focus": "The Bank of Japan has raised rates as wages and inflation strengthen."
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "focus": "Semiconductor exports are surging on AI-related demand."
+    }
+  ],
+  "common_theme": "Divergence beneath the AI-led expansion: the four economies are experiencing different combinations of inflation, interest rates, domestic demand and export strength.",
+  "concept": {
+    "title": "Monetary-policy divergence",
+    "explanation": "Monetary-policy divergence means central banks are moving in different directions. One may raise interest rates to fight inflation, while another keeps rates unchanged to support weak demand. These differences can affect currencies, bond yields, investment flows and trade competitiveness."
+  },
+  "quiz": {
+    "question": "Why might higher Japanese interest rates affect global financial markets?",
+    "options": [
+      "They can make yen-funded investments less attractive and influence bond yields.",
+      "They automatically increase China’s household consumption.",
+      "They guarantee that South Korean semiconductor exports will rise."
+    ],
+    "answer_index": 0,
+    "explanation": "When Japanese rates rise, borrowing cheaply in yen becomes less attractive. Investors may adjust positions in currencies, bonds and other assets."
+  },
+  "one_sentence": "The world economy is not moving as one machine: AI is accelerating some sectors while interest rates, domestic demand and trade are pulling countries in different directions.",
+  "sources": [
+    {
+      "name": "Federal Reserve",
+      "region": "United States",
+      "title": "Federal Reserve issues FOMC statement, December 9, 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+    },
+    {
+      "name": "Bank of Japan",
+      "region": "Japan",
+      "title": "Change in the Guideline for Money Market Operations, December 18, 2026",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "name": "China Foreign Exchange Trade System",
+      "region": "China",
+      "title": "Loan Prime Rate benchmark information",
+      "url": "https://www.chinamoney.org.cn/english/bmklpr/"
+    },
+    {
+      "name": "Korea Customs Service",
+      "region": "South Korea",
+      "title": "December 1–10, 2026 export and import figures",
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10186263&nttSnUrl=5a9a536e238b87bf015e68cd2a0317ef"
+    },
+    {
+      "name": "Associated Press",
+      "region": "United States / Japan",
+      "title": "Recent U.S. retail sales and Bank of Japan rate coverage",
+      "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c"
+    }
+  ]
+}
