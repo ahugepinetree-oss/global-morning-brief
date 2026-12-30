@@ -1,5 +1,11 @@
 [
   {
+    "date_iso": "2026-12-30",
+    "date_display": "December 30, 2026",
+    "headline": "The AI boom is strong—but domestic demand is the harder test",
+    "file": "data/archive/2026-12-30.json"
+  },
+  {
     "date_iso": "2026-12-29",
     "date_display": "December 29, 2026",
     "headline": "AI Chips: Growth Engine, Geopolitical Fault Line",
