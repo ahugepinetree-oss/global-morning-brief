@@ -1,5 +1,11 @@
 [
   {
+    "date_iso": "2027-01-02",
+    "date_display": "January 2, 2027",
+    "headline": "The AI boom is powering Asia—but reshaping trade rules",
+    "file": "data/archive/2027-01-02.json"
+  },
+  {
     "date_iso": "2027-01-01",
     "date_display": "January 1, 2027",
     "headline": "AI demand powers trade, but the gains are uneven",
